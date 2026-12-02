@@ -8,9 +8,9 @@
     "食肆": 145
   },
   "bestDiscountPct": 94,
-  "todayNew": 4,
+  "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-02T09:13:00.963Z",
+  "lastUpdatedAt": "2026-12-02T11:04:30.444Z",
   "deals": [
     {
       "category": "超市",
@@ -18,7 +18,7 @@
       "ends_at": "2026-12-02",
       "id": 2795,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "淘大檸檬茶",
       "post_text": "今日淘大（  零食物語 ）＄1蚊特價品\n​檸檬茶＄1蚊1盒＄6蚊一排",
       "post_url": "https://facebook.com/groups/369987237960476/permalink/1473878634237992/",
@@ -34,7 +34,7 @@
       "ends_at": "2026-12-02",
       "id": 2799,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "大公仔",
       "post_text": "葵涌廣場3085號舖Lucky Claw清貨大減價💡\n今日有Figure大優惠✨✨\n仲有大公仔$20 優惠✨✨\n.\n喺近葵芳邨嗰邊天橋入口嘅電梯上到3樓\n見到\"Yummy Mummy\"雪糕店\n喺佢隔離嘅\"Top世界\"入口入去轉左行到尾\n見到\"MG ONLY CUT\"招牌, 行過隔隔籬就係我哋啦\n(或者喺卷之屋後面條巷)\n.\n有任何問題隨時歡迎留言/DM查詢🪽\n多謝大家支持✨🫧",
       "post_url": "https://www.threads.com/@luckyclaw_shop/post/DgcIilqk0J6",
@@ -50,7 +50,7 @@
       "ends_at": null,
       "id": 2791,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "60歲或以上樂悠咭半價優惠／團體票",
       "post_text": "準備同屋企老友記去旅行要睇！60 歲或以上乘客用樂悠咭搭機場快綫有半價優惠，仲可以免費轉乘港鐵。香港站出發，最快24分鐘就直達機場！坐得舒服，又唔怕塞車！同行親友買團體票每人低至$42.5！黎緊去旅行一定用盡優惠！\n\n以上優惠受條款及細則約束。\nhttps://tinyurl.com/3ve4snph",
       "post_url": "https://facebook.com/groups/1011675959766407/permalink/1847746256159369/",
@@ -306,7 +306,7 @@
       "ends_at": "2026-12-11",
       "id": 2798,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "香港飛曼谷來回機票（一口價秒殺）",
       "post_text": "去旅行搶平機票？今次真係平到笑出聲！😱\nHopeGoo 聯乘 Visa 搞「一口價機票秒殺」，香港飛曼谷來回只需 HK$299，飛峴港都只係 HK$399 咋🤯！\n⚠️ 規則畫重點：\n1️⃣ 僅限香港或澳門本地發行嘅 Visa 信用卡付款。\n2️⃣ 每張 Visa 卡僅限搶購一次快閃機票。\n📅 12月4日：香港飛曼谷 HK$299/ 飛峴港 HK$399\n📅 12月9日：香港飛台北 HK$299 / 飛清邁 HK$399\n📅 12月11日：香港飛濟州 HK$599 / 飛東京 HK$999\n📌 記得 Save 低呢條 Threads，唔係轉頭就搵唔返個時間表同連結啦！\nLink 放咗喺留言區👇",
       "post_url": "https://www.threads.com/@ivyc.how/post/Dgbkck7GvM8",
@@ -12557,5 +12557,5 @@
       "store": "毛記大閘蟹"
     }
   ],
-  "syncedAt": "2026-12-02T19:00:35+08:00"
+  "syncedAt": "2026-12-02T21:01:15+08:00"
 }
