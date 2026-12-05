@@ -1,10 +1,10 @@
 {
   "bestDiscountPct": 94,
   "categoryCounts": {
-    "其他": 166,
+    "其他": 165,
     "網購": 76,
     "超市": 200,
-    "零售": 231,
+    "零售": 232,
     "食肆": 155
   },
   "deals": [
@@ -14,7 +14,7 @@
       "ends_at": "2026-12-13",
       "id": 3522,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "單次入場門票（2大2小，平日）",
       "post_text": "🧗‍♂️ 港島西大型室內遊樂場 Sooper Yoo，Scramble Course 障礙迷宮、Sooper F1 單車賽道、同虛擬獅子獵豹賽跑，仲有足球井字機同反應測試機，啱晒識郁識跳嘅小朋友放電！\n🔥 KKday 獨家第二張半價優惠，12 月 7 日 10:00 快閃開搶／開放預訂\n👶 單次入場門票（2大2小）平日 HK$375，即平均每組 1大1小 HK$187.5，每位入場小童仲送防滑襪一對！\n*適用日期星期二至五（12 月 9 日起，週末及假期不適用），4 歲或以上小童先啱玩\n用返我哋留言嗰條連結入去訂飛就得 👉\n優惠期至 12 月 13 日 23:59！\n親子好去處 #香港親子 #放假去邊 #堅尼地城",
       "post_url": null,
@@ -30,7 +30,7 @@
       "ends_at": null,
       "id": 3523,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "G-SHOCK DW-6900系列25週年紀念錶款",
       "post_text": "🔥 G-SHOCK DW-6900系列25週年紀念錶款🔥\n\n💥 清貨大減價 💥\n原價：$1380\n🔥 限時清貨價：$599 🔥\n\n😻多功能💖\n▪️200米防水\n▪️世界時間\n▪️鬧鐘 / 計時 / 倒數/燈光💡\n▪️超耐用抗震設計\n▪️全透明錶殼與錶帶搭配銀色面盤，錶盤會依光線折射的角度不同\n  而呈現漸層般的色彩\n\n✅ 全新現貨\n✅ 特別版\n✅ 原裝盒＋說明書全齊\n✅ 本地順豐包運\n\n⚠️ 清貨優惠｜數量有限｜售完即止\n📩 DM / Inbox 查詢及留貨\n\n#dw6900 #gshock #聖誕禮物 #christmasgifts #交換禮物🎁",
       "post_url": null,
@@ -46,7 +46,7 @@
       "ends_at": null,
       "id": 3511,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "桂格燕麥杏仁奶／黑芝麻",
       "post_text": "台灣製造桂格燕麥杏仁奶同黑芝麻$15一罐真係勁抵嘅😇 雖然呢D咁健康嘅嘢唔啱我但都可以買幾罐俾屋企人🙈 #友誠",
       "post_url": "https://facebook.com/groups/369987237960476/permalink/1477309020561620/",
@@ -62,7 +62,7 @@
       "ends_at": null,
       "id": 3512,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "台酒紅標米酒麻油雞麵（3包裝）",
       "post_text": "$38一袋台酒紅標米酒麻油雞麵3包裝😱 仲平過台灣買😍 #flashgreen",
       "post_url": "https://facebook.com/groups/369987237960476/permalink/1477291617230027/",
@@ -94,7 +94,7 @@
       "ends_at": "2026-12-09",
       "id": 3524,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "Clinique王牌Even Better Clinical鐳射淡斑精華10ml（2支/套）",
       "post_text": "預訂 | 2026年12月9日截 🌲🌸Clinique 王牌 Even Better Clinical™ 鐳射淡斑精華10ml (2支/套) | 12月尾至1月初到\n\n🕑截單日期： 2026年12月9日\n📦 預計到貨：12月尾至1月初（實際日期或會因供應商出貨安排而調整）\n\n💲價格：HK$89/套(2支/套)\n\n✨ 【7日見證發光肌！倩碧王牌「鐳射淡斑精華」10ml 】 ✨\n\n平時專櫃 30ml 要成 HK$520😱😱😱試用裝買3支=30ml... \n\n成日熬夜搞到面色暗沉？擠完暗瘡留低一撻撻千年痘印，遮瑕膏搽幾厚都遮唔住？😩\n\n救星到啦！Clinique 王牌 Even Better Clinical™ 鐳射淡斑精華，效果媲美專業醫學級療程，幫你從肌底擊退黑色素！",
       "post_url": null,
@@ -103,6 +103,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @exquisitebeautyhk",
       "store": "Exquisite Beauty HK"
+    },
+    {
+      "category": "零售",
+      "detail": "12月9日截單，12月尾至1月初到貨",
+      "ends_at": "2026-12-09",
+      "id": 3536,
+      "is_ad": true,
+      "is_new": true,
+      "item": "Even Better Clinical™鐳射淡斑精華10ml（2支/套）",
+      "post_text": "預訂 | 2026年12月9日截 🌲🌸Clinique 王牌 Even Better Clinical™ 鐳射淡斑精華10ml (2支/套) | 12月尾至1月初到\n\n🕑截單日期： 2026年12月9日\n📦 預計到貨：12月尾至1月初（實際日期或會因供應商出貨安排而調整）\n\n💲價格：HK$89/套(2支/套)\n\n✨ 【7日見證發光肌！倩碧王牌「鐳射淡斑精華」10ml 】 ✨\n\n平時專櫃 30ml 要成 HK$520😱😱😱試用裝買3支=30ml... \n\n成日熬夜搞到面色暗沉？擠完暗瘡留低一撻撻千年痘印，遮瑕膏搽幾厚都遮唔住？😩\n\n救星到啦！Clinique 王牌 Even Better Clinical™ 鐳射淡斑精華，效果媲美專業醫學級療程，幫你從肌底擊退黑色素！",
+      "post_url": "https://www.threads.com/@exquisitebeautyhk/post/DgkkoXLE9jn",
+      "posted_at": "2026-12-05T15:12:03.000Z",
+      "price_text": "HK$89/套（專櫃30ml HK$520）",
+      "source_key": "threads-search",
+      "source_name": "Threads @exquisitebeautyhk",
+      "store": "Clinique"
     },
     {
       "category": "零售",
@@ -13239,27 +13255,11 @@
       "source_key": "threads-search",
       "source_name": "Threads @rsgt_global2",
       "store": "Global2"
-    },
-    {
-      "category": "其他",
-      "detail": "每帳號限買一張，買咗唔退得，11月26日中午12點開搶，換領期至2027年3月31日",
-      "ends_at": null,
-      "id": 1580,
-      "is_ad": true,
-      "is_new": false,
-      "item": "景點門票及澳門酒店自助餐（香港迪士尼、海洋公園、珠海長隆、澳門摩天輪、新葡京及W酒店自助餐）",
-      "post_text": "🎊「多謝大家入嚟！🍾今日呢個係我哋Global2突破9萬粉絲專屬福利🔥\n今次分兩大類筍貨：一係各個熱門景點門票，一係澳門酒店自助餐，全部$9.9起！\n重點同大家講清楚：呢啲券買咗唔使即刻用，可以囤住慢慢諗幾時去，最遲去到2027年3月31號換領就得！\n門票全部大小同價，好多大家鍾意嘅選擇：珠海長隆、香港迪士尼、海洋公園、澳門摩天輪、新葡京同W酒店自助餐等等。\n提醒大家一個重要規則：門票及自助餐每一個會員帳號只可以買一張；所有券一經買咗就唔可以退、唔可以取消，逾期就作廢，大家落單之前記得睇清楚條款！\n⚠️11月26號中午12點正式開搶，數量有限，先到先得，記得去Global2官網或者APP搶！」\n\n#global2 #澳門美食 #澳門自助餐 #珠海長隆 #香港迪士尼 #深圳周末遊 #大灣區旅遊 #優惠門票 #海洋公園",
-      "post_url": null,
-      "posted_at": "2026-11-23T13:32:09.000Z",
-      "price_text": "$9.9起",
-      "source_key": "threads-search",
-      "source_name": "Threads @rsgt_global2",
-      "store": "Global2"
     }
   ],
-  "lastUpdatedAt": "2026-12-05T19:12:55.947Z",
+  "lastUpdatedAt": "2026-12-05T21:10:19.920Z",
   "sourceTotal": 15,
-  "syncedAt": "2026-12-06T05:02:25+08:00",
-  "todayNew": 5,
+  "syncedAt": "2026-12-06T07:01:53+08:00",
+  "todayNew": 1,
   "totalLive": 828
 }
