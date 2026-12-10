@@ -1,18 +1,66 @@
 {
-  "totalLive": 854,
+  "totalLive": 856,
   "categoryCounts": {
-    "其他": 184,
+    "其他": 185,
     "網購": 66,
     "超市": 194,
-    "零售": 256,
-    "食肆": 154
+    "零售": 255,
+    "食肆": 156
   },
   "bestDiscountPct": 94,
-  "todayNew": 0,
+  "todayNew": 3,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-09T21:10:48.973Z",
-  "syncedAt": "2026-12-10T07:00:21+08:00",
+  "lastUpdatedAt": "2026-12-09T23:18:46.360Z",
+  "syncedAt": "2026-12-10T09:05:52+08:00",
   "deals": [
+    {
+      "category": "食肆",
+      "detail": "冰鎮海鮮、雜錦魚生壽司、甜品；節日有即開生蠔、雪蟹腳、燒火雞",
+      "ends_at": null,
+      "id": 4197,
+      "is_ad": false,
+      "is_new": true,
+      "item": "海鮮半自助晚餐",
+      "post_text": "灣仔諾富特世紀酒店Le Café海鮮半自助晚餐低至HK$215，仲有低至6折好吸引🦐\r\n冰鎮海鮮、雜錦魚生壽司同甜品輪住上，節日仲有即開生蠔、雪蟹腳同燒火雞🦀✨",
+      "post_url": "https://www.threads.com/@buffetpromo/post/DgvtqlWiefg",
+      "posted_at": "2026-12-09T23:02:41.000Z",
+      "price_text": "低至HK$215，低至6折",
+      "source_key": "threads-search",
+      "source_name": "Threads @buffetpromo",
+      "store": "灣仔諾富特世紀酒店 Le Café"
+    },
+    {
+      "category": "食肆",
+      "detail": "冰鎮海鮮、雜錦魚生壽司、甜品；節日有即開生蠔、雪蟹腳、燒火雞",
+      "ends_at": null,
+      "id": 4196,
+      "is_ad": false,
+      "is_new": true,
+      "item": "海鮮半自助晚餐",
+      "post_text": "灣仔諾富特世紀酒店Le Café海鮮半自助晚餐低至6折😍\n\n冰鎮海鮮、雜錦魚生壽司同甜品都有🤤\n\n聖誕新年節日自助晚餐7折\n即開生蠔、雪蟹腳同燒火雞🦀",
+      "post_url": "https://www.threads.com/@jetsopapa/post/DgvtNLQFMrC",
+      "posted_at": "2026-12-09T22:58:40.000Z",
+      "price_text": "低至6折；聖誕新年節日自助晚餐7折",
+      "source_key": "threads-search",
+      "source_name": "Threads @jetsopapa",
+      "store": "灣仔諾富特世紀酒店 Le Café"
+    },
+    {
+      "category": "其他",
+      "detail": "落雨Call車優惠",
+      "ends_at": null,
+      "id": 4195,
+      "is_ad": false,
+      "is_new": true,
+      "item": "Call車",
+      "post_text": "突發‼️落雨Call車優惠 🔥\n💥 Alipay Call 車竟然可以減 $108\n🎟️ 優惠碼：Dec12\n番工放工落雨記得用！",
+      "post_url": "https://www.threads.com/@pigwingka/post/Dgvs44_Dhq2",
+      "posted_at": "2026-12-09T22:55:51.000Z",
+      "price_text": "減$108，優惠碼Dec12",
+      "source_key": "threads-search",
+      "source_name": "Threads @pigwingka",
+      "store": "Alipay"
+    },
     {
       "category": "其他",
       "detail": "指定地址；另有2500M連WiFi 7月費低至$148、CSL家居5G寬頻連WiFi 6 Router月費$108、手機5G低至$98、三重足球組合月費低至$248",
@@ -13660,22 +13708,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @techritual",
       "store": "Parallels"
-    },
-    {
-      "category": "零售",
-      "detail": "11月27日–12月17日",
-      "ends_at": "2026-12-17",
-      "id": 2148,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Bifina益生菌系列",
-      "post_text": "嗶嗶——真人上演．腸道馬拉松 START！！🏃‍♂️💥\n究竟 @edanlui 可唔可以直達終點？🤯\n \n面對高溫🔥＋油膩🍗＋胃酸 🧪等挑戰，真係少啲耐力都唔得！\n \n想要成功通關，冠軍腸道好手E先生強力推薦 —— #森下仁丹Bifina益生菌！\n \n憑藉日本專利  #三層耐酸性晶球技術，\n完美保護好菌抵禦胃酸侵襲，確保90%活菌直達腸道，\n順利以冠軍姿態衝過終點🏆\n \n仲有4大針對性配方，全方位守護你嘅腸道健康：\n🟠 Bifina Slim｜暢便瘦身：排毒清宿便、降低內臟皮下脂\n🔴 Bifina Si｜動腸抗敏：改善濕敏、增強免疫力\n🔵 Bifina S｜動腸暢便：促進腸道蠕動、解決排便不順、踢走宿便腩\n🟡 Bifina EX｜動腸護胃：100億好菌量，平衡腸胃菌群、舒緩胃部不適\n \n咪話唔提你，年終限時激賞 開始啦～\n由11月27日 – 12月17日， 凡購買Bifina益生菌系列，即享折上折優惠，額外再買5送1！\n再加送限量【EDAN X 森下仁丹 Stick with E 2027 磁吸月曆】一個！數量有限，送完即止！即刻入手: https://bit.ly/4Cs6Swx",
-      "post_url": null,
-      "posted_at": "2026-11-27T13:02:40.000Z",
-      "price_text": "買5送1（另送限量月曆）",
-      "source_key": "threads-search",
-      "source_name": "Threads @jintanhk",
-      "store": "森下仁丹"
     }
   ]
 }
