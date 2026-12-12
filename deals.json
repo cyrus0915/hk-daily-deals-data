@@ -1,18 +1,34 @@
 {
-  "totalLive": 869,
+  "totalLive": 870,
   "categoryCounts": {
-    "其他": 181,
+    "其他": 182,
     "網購": 60,
     "超市": 179,
     "零售": 298,
     "食肆": 151
   },
   "bestDiscountPct": 94,
-  "todayNew": 0,
+  "todayNew": 1,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-12T17:08:29.029Z",
-  "syncedAt": "2026-12-13T03:01:22+08:00",
+  "lastUpdatedAt": "2026-12-12T21:04:38.432Z",
+  "syncedAt": "2026-12-13T07:01:41+08:00",
   "deals": [
+    {
+      "category": "其他",
+      "detail": "尖沙咀；12月11日12PM快閃開搶",
+      "ends_at": null,
+      "id": 4505,
+      "is_ad": false,
+      "is_new": true,
+      "item": "節日限定90分鐘香薰按摩＋無邊際泳池＋健身中心（女賓）",
+      "post_text": "🔥 12月11日 12PM 快閃開搶\n\nThe Mira Hong Kong MiraSpa\n\n節日限定🎄買一送一90分鐘香薰按摩＋無邊際泳池＋健身中心（女賓）\n\n香港好去處 #玩樂優惠 #尖沙咀 #Spa優惠",
+      "post_url": null,
+      "posted_at": "2026-12-12T21:00:15.000Z",
+      "price_text": "買一送一",
+      "source_key": "threads-search",
+      "source_name": "Threads @jetsohubhk",
+      "store": "The Mira Hong Kong MiraSpa"
+    },
     {
       "category": "食肆",
       "detail": "旺角雅蘭中心",
@@ -284,6 +300,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @5newshk",
       "store": "Klook"
+    },
+    {
+      "category": "超市",
+      "detail": "指定分店：秀茂坪、上水名都、紅磡聯盛、大圍Market Place、屯門蝴蝶惠康；推廣員只喺11至13同18至22號在場先有得拎",
+      "ends_at": null,
+      "id": 4495,
+      "is_ad": false,
+      "is_new": false,
+      "item": "小寧波湯圓滿$158送車",
+      "post_text": "勁嘢，我買幾盒湯圓做節就已經攞咗架車\n￼買小寧波湯圓滿158就拎得走。\n\n補充返，費事大家摸門釘，\n\n見到張嘢寫住係有指定分店\n\n秀茂坪惠康，上水名都惠康，紅磡聯盛惠康，大圍惠康Market Place，屯門蝴蝶惠康\n\n同埋阿姐話佢喺度先有得拎， \n\n佢淨係會企11至13同埋18至22號",
+      "post_url": "https://facebook.com/groups/499964309314902/permalink/1142388018405858/",
+      "posted_at": "2026-12-12T10:52:38.000Z",
+      "price_text": "買滿$158",
+      "source_key": "499964309314902",
+      "source_name": "超市優惠關注組（Loee）",
+      "store": "惠康"
     },
     {
       "category": "其他",
@@ -13900,22 +13932,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @buffetpromo",
       "store": "Kingdom王國樂園、Childlike童心樂園"
-    },
-    {
-      "category": "超市",
-      "detail": "5分鐘有得食",
-      "ends_at": null,
-      "id": 2472,
-      "is_ad": false,
-      "is_new": false,
-      "item": "一人份酸菜魚打邊爐",
-      "post_text": "$38 喺惠康買到一人份酸菜魚打邊爐，5 分鐘有得食係咩玩法？🍲✨\n\n金湯底濃到掛汁、微辣勁暖胃，魚片爽脆到連我媽都問：「有冇得單買一包魚片？」😂\n冬天懶人晚餐天花板正式誕生❄️🙌",
-      "post_url": "https://www.threads.com/@buntot.meeeei/post/DgXMiCgkmLK",
-      "posted_at": "2026-11-30T10:31:21.000Z",
-      "price_text": "$38",
-      "source_key": "threads-search",
-      "source_name": "Threads @buntot.meeeei",
-      "store": "惠康"
     }
   ]
 }
