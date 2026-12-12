@@ -1,17 +1,17 @@
 {
-  "totalLive": 875,
+  "totalLive": 868,
   "categoryCounts": {
-    "其他": 183,
+    "其他": 182,
     "網購": 60,
     "超市": 179,
-    "零售": 301,
-    "食肆": 152
+    "零售": 297,
+    "食肆": 150
   },
   "bestDiscountPct": 94,
   "todayNew": 10,
   "sourceTotal": 15,
   "lastUpdatedAt": "2026-12-12T13:07:28.063Z",
-  "syncedAt": "2026-12-12T22:59:39+08:00",
+  "syncedAt": "2026-12-13T01:00:28+08:00",
   "deals": [
     {
       "category": "零售",
@@ -334,22 +334,6 @@
       "store": "魚川居"
     },
     {
-      "category": "其他",
-      "detail": "雙12優惠；實測九龍塘去尖沙咀$6、觀塘去旺角$7",
-      "ends_at": "2026-12-12",
-      "id": 4456,
-      "is_ad": false,
-      "is_new": false,
-      "item": "call車",
-      "post_text": "Alipay 大推雙12 call車瘋狂優惠‼️\n只要call車前入個code 就可減$80~ \n▓個code係 CJ888\n\n勁抵‼️勁抵‼️ 實測左 車費幾蚊雞～\n九龍塘去尖沙咀 $6蚊\n\n觀塘去旺角 $7蚊\n\n既然唔洗俾原價 不如一齊瘋狂搭😝‼️‼️‼️‼️",
-      "post_url": null,
-      "posted_at": "2026-12-12T08:42:52.000Z",
-      "price_text": "入code CJ888減$80",
-      "source_key": "threads-search",
-      "source_name": "Threads @howard_lai",
-      "store": "Alipay"
-    },
-    {
       "category": "零售",
       "detail": "銀廠年底清貨",
       "ends_at": null,
@@ -652,22 +636,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @jetsoslab.net1",
       "store": "OK便利店"
-    },
-    {
-      "category": "零售",
-      "detail": "雙12限時優惠，買多件享最高6折，滿$480送禮",
-      "ends_at": "2026-12-12",
-      "id": 4436,
-      "is_ad": false,
-      "is_new": false,
-      "item": "精選拖鞋",
-      "post_text": "🏆 今日時裝著數王 — havaianas！\n雙12限時優惠：精選兩對$198，買多件享最高6折，滿額送禮。\n\nDouble 12 sale: 2 pairs for $198, up to 40% off with multibuy discounts, and free gift over $480.\n\n仲有 EugeneBaby · new era · Harbour City Bazaar · petit bateau 等4大著數 👇 Swipe 睇晒！\n\n你最想要邊個？💬 留言話我知！\n\n🛒 今日Top 5全攻略 👉 https://brandon.promo?utm_source=buffer&utm_medium=reel&utm_campaign=top5_daily_reel\n\n著數 #香港著數 #HKDeals #jetso #top5 #今日著數 #brandonpromo #hkfashion #時裝優惠 #Reels #ReelsHK #香港Reels\n\n🎵 Carefree — Kevin MacLeod (CC BY 4.0)",
-      "post_url": null,
-      "posted_at": "2026-12-12T04:31:40.000Z",
-      "price_text": "兩對$198",
-      "source_key": "threads-search",
-      "source_name": "Threads @brandonjetso",
-      "store": "havaianas"
     },
     {
       "category": "超市",
@@ -1500,22 +1468,6 @@
       "source_key": "369987237960476",
       "source_name": "超市關注組",
       "store": "惠康"
-    },
-    {
-      "category": "食肆",
-      "detail": "大埔墟站TAP 20號舖新店開幕；每日限量100杯；須Follow官方IG或小紅書",
-      "ends_at": "2026-12-12",
-      "id": 4321,
-      "is_ad": false,
-      "is_new": false,
-      "item": "任何茶飲（買任何茶飲送檸香梅子凍一杯）",
-      "post_text": "🚨 吃茶三千買一送一！聽日最後一日！🧋\n\n大埔嘅朋友有福啦！吃茶三千正式進駐大埔墟站，今次新店開幕仲有4重優惠！🔥\n\n1️⃣ 12月10日至12日\n購買任何茶飲，即送檸香梅子凍一杯！每日限量100杯！\n\n2️⃣ 12月10日至31日\nFollow官方IG或小紅書，免費送限定磁石貼！\n\n3️⃣ 12月13日至19日\n單筆消費滿100蚊，即送9折優惠券一張！\n\n4️⃣ 12月20日至31日\n買兩杯或以上飲品，即送限定帆布袋一個！\n\n📍 港鐵大埔墟站TAP 20號舖\n\n⚠️ 以上優惠均須Follow官方IG或小紅書，贈品數量有限，送完即止！\n\n住大埔或者搭東鐵嘅朋友，呢兩日經過記得留意啦！😆\n\n記得 Share 埋俾你啲大埔朋友，同埋記住 Follow 我哋，唔好錯過其他特別優惠呀！🏃💨\n\n#吃茶三千 #ChiChaSanChen #大埔美食 #大埔墟 #買一送一 #新店開幕 #香港美食 #限時優惠",
-      "post_url": "https://www.threads.com/t/Dgyf-xJAEbl",
-      "posted_at": "2026-12-11T01:00:47.000Z",
-      "price_text": "買一送一",
-      "source_key": "threads-search",
-      "source_name": "Threads @eatdrink9071007",
-      "store": "吃茶三千"
     },
     {
       "category": "食肆",
@@ -2942,22 +2894,6 @@
       "store": "百佳"
     },
     {
-      "category": "零售",
-      "detail": "限時預訂12月6–12日；單品預訂送旅行套裝",
-      "ends_at": "2026-12-12",
-      "id": 4142,
-      "is_ad": true,
-      "is_new": false,
-      "item": "珍珠修護再生精華液（30ml）＋珍珠亮白保濕乳霜（50ml）set裝",
-      "post_text": "「珍珠修護再生精華液」以有機大馬士革玫瑰花水為基底，指腹輕輕一推，水潤感在雙頰慢慢散開🌹\n\n連日夜瞓，卸妝後的雙頰又乾又暗啞\n花水配合玻尿酸與香港納米珍珠母粉，為缺水肌膚補濕，讓雙頰看起來飽滿一點，素顏也多一點光澤\n睡前 3–4 滴，清透不黏膩，再搽上「珍珠亮白保濕乳霜」，把這份水潤留住\n\n✨新品✨限時預訂 ｜ 12 月 6–12 日 \n珍珠修護再生精華液 （30 ml）+ 珍珠亮白保濕乳霜 （50 ml）\n預訂價 HK$888🎁 再送價值 HK$388 的珍珠亮白修護面膜一盒（5 片裝）\n\n✈️ 單品預訂禮｜ 珍珠修護再生精華液（30 ml）或 珍珠亮白保濕乳霜 （50 ml）\n送 PPRI 護膚旅行套裝價值$75，內含旅行裝乳霜及精華液各 1 件＋珍珠亮白修護面膜 1 片\n讓你去旅行都可以好好護膚❤️\n\n立即到珍珠力量官網預訂享受優惠～\n🛒 www.pprihk.com\n\n#大馬士革玫瑰花水 #夜間保養 #預訂禮遇  #精華 #美肌",
-      "post_url": null,
-      "posted_at": "2026-12-09T13:02:41.000Z",
-      "price_text": "預訂價HK$888（送價值HK$388面膜一盒）",
-      "source_key": "threads-search",
-      "source_name": "Threads @pearlpowerhk",
-      "store": "珍珠力量"
-    },
-    {
       "category": "其他",
       "detail": "12月10日10:00開搶，4大門票折扣，聖誕適用",
       "ends_at": null,
@@ -3836,22 +3772,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @qshopqshopp_",
       "store": "qshop"
-    },
-    {
-      "category": "零售",
-      "detail": "限時5天：8/12-12/12；買2件全單減$10、買3件減$20",
-      "ends_at": "2026-12-12",
-      "id": 4048,
-      "is_ad": true,
-      "is_new": false,
-      "item": "Erin Hobo Bag（韓國牛皮袋）",
-      "post_text": "🇰🇷 韓國牛皮袋・冬日限定團 \n\nErin Hobo Bag\nBlack/Brown\n💰 團購價 $529（一件包郵）\n\n✓ 高質柔軟真牛皮\n✓ 袋身輕、容量大\n✓ 型格易配撘\n\nMADE IN KOREA\n———————\n\n【韓國牛皮袋・冬日限定團優惠】\n📅 限時 5 天：8/12 - 12/12\n\n✨ 一件包郵 (順豐 / 京東)\n✨ 多買多減 (全單計算)：買 2 件全單減 $10、買 3 件全單減 $20（如此類推）\n\n📩 下單方式： 只限 DM / WhatsApp 落單",
-      "post_url": null,
-      "posted_at": "2026-12-08T20:16:31.000Z",
-      "price_text": "團購價$529（一件包郵）",
-      "source_key": "threads-search",
-      "source_name": "Threads @cheli.room",
-      "store": "cheli.room"
     },
     {
       "category": "食肆",
@@ -7036,22 +6956,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @ykmedicine",
       "store": "盈康"
-    },
-    {
-      "category": "零售",
-      "detail": "12月6–12日限時預訂；單品預訂送價值$75護膚旅行套裝",
-      "ends_at": "2026-12-12",
-      "id": 3592,
-      "is_ad": true,
-      "is_new": false,
-      "item": "珍珠修護再生精華液（30ml）＋珍珠亮白保濕乳霜（50ml）",
-      "post_text": "新品登場 ✨ 把香港的珠光，養成素顏的水光\n\n ✨珍珠修護再生精華液 & 珍珠亮白保濕乳霜 ✨\n港大初創品牌 PPRI 珍珠力量，源自鄒國昌教授與甄華達博士的科研團隊。我們研究珍珠母粉的抗氧化潛力，如今更把香港納米珍珠母粉融入兩款本地製造的護膚新品\n\n早晚配搭使用，兩步就好\n💧 先用精華補水，讓乾燥暗啞的雙頰看起來更飽滿、透亮\n🤍 再用乳霜鎖水，減輕繃緊感，惠留下柔軟細滑的觸感\n\n✨新品✨限時預訂!!｜ 12 月 6–12 日 \n珍珠修護再生精華液 （30 ml）+ 珍珠亮白保濕乳霜 （50 ml）\n預訂價 HK$888🎁 再送價值 HK$388 的珍珠亮白修護面膜一盒（5 片裝）\n\n✈️ 單品預訂禮｜ 珍珠修護再生精華液（30 ml）或 珍珠亮白保濕乳霜 （50 ml）\n送 PPRI 護膚旅行套裝價值$75，內含旅行裝乳霜及精華液各 1 件＋珍珠亮白修護面膜 1 片\n讓你去旅行都可以好好護膚❤️\n\n立即到珍珠力量官網預訂享受優惠～\n🛒 www.pprihk.com\n\n#香港製造 #新品預訂 #抗氧化 #素顏 #水光肌 香港品牌",
-      "post_url": null,
-      "posted_at": "2026-12-06T03:00:29.000Z",
-      "price_text": "預訂價HK$888，送價值HK$388珍珠亮白修護面膜一盒",
-      "source_key": "threads-search",
-      "source_name": "Threads @pearlpowerhk",
-      "store": "PPRI珍珠力量"
     },
     {
       "category": "超市",
@@ -10892,22 +10796,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @imperial_diamond_jewellery",
       "store": "皇鑽世家"
-    },
-    {
-      "category": "食肆",
-      "detail": "KFC App外送",
-      "ends_at": "2026-12-12",
-      "id": 2925,
-      "is_ad": false,
-      "is_new": false,
-      "item": "雙12雞桶",
-      "post_text": "🍗大癲！KFC App外送 雙12雞桶限時優惠！買1送12 😱😱😱",
-      "post_url": "https://facebook.com/groups/206629613219432/permalink/2257641641451542/",
-      "posted_at": "2026-12-03T04:27:31.000Z",
-      "price_text": "買1送12",
-      "source_key": "206629613219432",
-      "source_name": "香港買餸關注組",
-      "store": "KFC"
     },
     {
       "category": "零售",
