@@ -1,25 +1,41 @@
 {
   "totalLive": 873,
   "categoryCounts": {
-    "其他": 184,
+    "其他": 183,
     "網購": 58,
-    "超市": 176,
-    "零售": 300,
-    "食肆": 155
+    "超市": 177,
+    "零售": 299,
+    "食肆": 156
   },
   "bestDiscountPct": 94,
-  "todayNew": 1,
+  "todayNew": 2,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-13T07:06:04.864Z",
-  "syncedAt": "2026-12-13T17:02:02+08:00",
+  "lastUpdatedAt": "2026-12-13T09:05:07.957Z",
+  "syncedAt": "2026-12-13T19:01:11+08:00",
   "deals": [
+    {
+      "category": "超市",
+      "detail": "只限今個星期五、六、日；85折係指定貨品同會員優惠，詳情問店員",
+      "ends_at": null,
+      "id": 4553,
+      "is_ad": false,
+      "is_new": true,
+      "item": "肉類櫃位精選指定貨品85折：山形乙女牛冰鮮A5級和牛西冷/肉眼、韓國橫城冰鮮韓牛西冷1++、澳洲M9+黑毛和牛冰鮮西冷、騸牯手切牛套餐",
+      "post_text": "指定貨品85折，只限今個星期五、六、日！\n聖誕前入貨好時機，肉類櫃位精選：\n🥩 山形乙女牛冰鮮A5級和牛西冷/肉眼 $228/100g\n🥩 韓國橫城冰鮮韓牛西冷 1++級別 $218/100g\n🥩 澳洲M9+黑毛和牛冰鮮西冷 $148/100g\n🐷 西班牙頂級伊比利亞黑毛豬、北海道乳清豬腩都有\n\n打邊爐嘅朋友留意埋騸牯手切牛套餐：$198大碟任選2份、$298細碟任選6份、$99手打牛丸任選3包。本地騸牯牛，牛味濃，淥8秒就食得。\n85折係指定貨品同會員優惠，詳情問返店員。邊款最吸引你？留言話我知👇\n#citysuper #超市優惠 #和牛 #韓牛 #打邊爐 #騸牯牛",
+      "post_url": "https://facebook.com/groups/1011675959766407/permalink/1859056121695049/",
+      "posted_at": "2026-12-13T05:11:09.000Z",
+      "price_text": "指定貨品85折；A5和牛$228/100g、韓牛$218/100g、澳洲M9+和牛$148/100g；騸牯手切牛套餐$198大碟任選2份/$298細碟任選6份/$99手打牛丸任選3包",
+      "source_key": "1011675959766407",
+      "source_name": "減價優惠情報組 JetsoSuper",
+      "store": "city'super"
+    },
     {
       "category": "超市",
       "detail": "只限今個星期五、六、日；85折係指定貨品同會員優惠，詳情問返店員",
       "ends_at": "2026-12-13",
       "id": 4550,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "指定貨品85折：山形乙女牛冰鮮A5級和牛西冷/肉眼、韓國橫城冰鮮韓牛西冷1++級別、澳洲M9+黑毛和牛冰鮮西冷、騸牯手切牛套餐等肉類櫃位精選",
       "post_text": "指定貨品85折，只限今個星期五、六、日！\n聖誕前入貨好時機，肉類櫃位精選：\n\n🥩 山形乙女牛冰鮮A5級和牛西冷/肉眼 $228/100g\n\n🥩 韓國橫城冰鮮韓牛西冷 1++級別 $218/100g\n\n🥩 澳洲M9+黑毛和牛冰鮮西冷 $148/100g\n\n🐷 西班牙頂級伊比利亞黑毛豬、北海道乳清豬腩都有\n\n打邊爐嘅朋友留意埋騸牯手切牛套餐：$198大碟任選2份、$298細碟任選6份、$99手打牛丸任選3包。本地騸牯牛，牛味濃，淥8秒就食得。\n\n85折係指定貨品同會員優惠，詳情問返店員。邊款最吸引你？留言話我知👇\n\n#citysuper #超市優惠 #和牛 #韓牛 #打邊爐 #騸牯牛",
       "post_url": "https://facebook.com/groups/499964309314902/permalink/1143253294985997/",
@@ -1164,6 +1180,22 @@
       "source_key": "1011675959766407",
       "source_name": "減價優惠情報組 JetsoSuper",
       "store": "美國康寧（香港工展會）"
+    },
+    {
+      "category": "食肆",
+      "detail": "尖沙咀堪富利士道1-2A號One Humphreys地下；每日首300位堂食客叫至少一款食品（飲品不計）即送，至12月23日",
+      "ends_at": "2026-12-23",
+      "id": 4556,
+      "is_ad": false,
+      "is_new": true,
+      "item": "開幕優惠送本鮪三貫（大拖羅、中拖羅、赤身）",
+      "post_text": "#壽司三昧 #尖沙咀\n\n尖沙咀有免費拖羅，唔係講笑。壽司三昧開幕優惠去到12月23日，每日首300位堂食客叫至少一款食品（飲品唔計），就送本鮪三貫——大拖羅、中拖羅、赤身，原價HK$90，而家免費。平時壽司最平HK$11一件起，食幾件再攞埋三貫，條數點計都抵。想食記得早啲排，300個名額唔等人。\n\n💰 本鮪三貫 HK$90→免費（至12月23日，每日首300名）；壽司 HK$11/件起\n\n📍 尖沙咀堪富利士道1-2A號 One Humphreys地下\n\n你哋會為咗免費拖羅排隊，定係寧願畀錢食唔使排？留言話我知！",
+      "post_url": "https://facebook.com/groups/143992352991179/permalink/2179071342816593/",
+      "posted_at": "2026-12-12T03:05:10.000Z",
+      "price_text": "原價HK$90，免費",
+      "source_key": "143992352991179",
+      "source_name": "香港好食抵食餐廳推介（歡迎報料）",
+      "store": "壽司三昧"
     },
     {
       "category": "零售",
@@ -5374,22 +5406,6 @@
       "store": "魚一壽司"
     },
     {
-      "category": "其他",
-      "detail": "經lookurcard申請；優惠期至12月31日",
-      "ends_at": "2026-12-31",
-      "id": 3871,
-      "is_ad": true,
-      "is_new": false,
-      "item": "迎新優惠（批卡後額外送HK$500超市禮券）",
-      "post_text": "手上無sim credit card 又想申請返一張?\n而家經lookurcard申請做緊額外迎新優惠\n優惠期去到12月31日號‼️\n批卡後額外送HK$500超市禮券\n仲等?啱嘅就快啲申請啦\n👉申請連結: https://bit.ly/4z3JimV\n🗒️迎新表格: lookurcard.com/sim-credit-form/",
-      "post_url": null,
-      "posted_at": "2026-12-07T15:09:18.000Z",
-      "price_text": "送HK$500超市禮券",
-      "source_key": "threads-search",
-      "source_name": "Threads @lookurcard",
-      "store": "sim Credit Card"
-    },
-    {
       "category": "食肆",
       "detail": "要先登記後簽賬；魚一壽司適用元朗同銅鑼灣實體店；12月份優惠第2階段；兩間加埋每階段$400回贈上限",
       "ends_at": null,
@@ -5404,6 +5420,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @lookurcard",
       "store": "魚一壽司／Wooo"
+    },
+    {
+      "category": "其他",
+      "detail": "經lookurcard申請；優惠期至12月31日",
+      "ends_at": "2026-12-31",
+      "id": 3871,
+      "is_ad": true,
+      "is_new": false,
+      "item": "迎新優惠（批卡後額外送HK$500超市禮券）",
+      "post_text": "手上無sim credit card 又想申請返一張?\n而家經lookurcard申請做緊額外迎新優惠\n優惠期去到12月31日號‼️\n批卡後額外送HK$500超市禮券\n仲等?啱嘅就快啲申請啦\n👉申請連結: https://bit.ly/4z3JimV\n🗒️迎新表格: lookurcard.com/sim-credit-form/",
+      "post_url": null,
+      "posted_at": "2026-12-07T15:09:18.000Z",
+      "price_text": "送HK$500超市禮券",
+      "source_key": "threads-search",
+      "source_name": "Threads @lookurcard",
+      "store": "sim Credit Card"
     },
     {
       "category": "其他",
@@ -12302,22 +12334,6 @@
       "store": "百佳"
     },
     {
-      "category": "食肆",
-      "detail": "活動從今天開始",
-      "ends_at": null,
-      "id": 2934,
-      "is_ad": false,
-      "is_new": false,
-      "item": "星冰樂",
-      "post_text": "幫各位先衝了 星巴克買星冰樂送軟餅乾活動從今天開始喔",
-      "post_url": null,
-      "posted_at": "2026-12-02T10:30:38.000Z",
-      "price_text": "買星冰樂送軟餅乾",
-      "source_key": "threads-search",
-      "source_name": "Threads @1y0qi0n0",
-      "store": "星巴克"
-    },
-    {
       "category": "超市",
       "detail": "",
       "ends_at": null,
@@ -12332,6 +12348,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @wtifwtif",
       "store": "百佳"
+    },
+    {
+      "category": "食肆",
+      "detail": "活動從今天開始",
+      "ends_at": null,
+      "id": 2934,
+      "is_ad": false,
+      "is_new": false,
+      "item": "星冰樂",
+      "post_text": "幫各位先衝了 星巴克買星冰樂送軟餅乾活動從今天開始喔",
+      "post_url": null,
+      "posted_at": "2026-12-02T10:30:38.000Z",
+      "price_text": "買星冰樂送軟餅乾",
+      "source_key": "threads-search",
+      "source_name": "Threads @1y0qi0n0",
+      "store": "星巴克"
     },
     {
       "category": "超市",
@@ -13326,22 +13358,6 @@
       "store": "大家樂"
     },
     {
-      "category": "零售",
-      "detail": "坑口東港城一田超市Pop-up，01/12至28/12，會場限定優惠價",
-      "ends_at": "2026-12-28",
-      "id": 2599,
-      "is_ad": true,
-      "is_new": false,
-      "item": "日本精品咖啡豆及掛耳包（Fuglen Coffee Tokyo、Muu COFFEE、Mel Coffee、YOUMECA、CAFEC等）",
-      "post_text": "『M3 Coffee 坑口東港城一田 Pop-up』\n\n由即日起至12月28日，M3 會到將軍澳坑口東港城一田超市「一田冬日聖誕禮語」擺Pop Up。\n\n今次，我們會帶來多個人氣日本精品咖啡品牌，包括Muu COFFEE\n酒珈琲、Mel Coffee 、Fuglen Coffee 、YOUMECA及CAFEC 濾紙，還會有更多牌子推出，仲會以會場限定優惠價推出，等大家一同感受日本烘焙咖啡的極致。\n\n今次我們會帶以下咖啡豆同大家見面\nFUGLEN COFFEE TOKYO\nMuu COFFEE\nMel Coffee\nYOUMECA\nCAFEC\n\n日期：01/12 - 28/12\n地點：坑口一田超市（將軍澳坑口東港城2樓）\n優惠：所有咖啡豆及掛耳包均2件9折；3件85折，不需同款，可一併計算。\n\n#m3coffee #森山珈琲 #坑口一田 #日本烘焙咖啡豆專門店",
-      "post_url": null,
-      "posted_at": "2026-12-01T06:43:57.000Z",
-      "price_text": "2件9折、3件85折",
-      "source_key": "threads-search",
-      "source_name": "Threads @m3cnz",
-      "store": "M3 Coffee"
-    },
-    {
       "category": "超市",
       "detail": "會場限定優惠價；12月1-28日",
       "ends_at": "2026-12-28",
@@ -13356,6 +13372,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @m3cnz",
       "store": "M3 Coffee（坑口東港城一田Pop-up）"
+    },
+    {
+      "category": "零售",
+      "detail": "坑口東港城一田超市Pop-up，01/12至28/12，會場限定優惠價",
+      "ends_at": "2026-12-28",
+      "id": 2599,
+      "is_ad": true,
+      "is_new": false,
+      "item": "日本精品咖啡豆及掛耳包（Fuglen Coffee Tokyo、Muu COFFEE、Mel Coffee、YOUMECA、CAFEC等）",
+      "post_text": "『M3 Coffee 坑口東港城一田 Pop-up』\n\n由即日起至12月28日，M3 會到將軍澳坑口東港城一田超市「一田冬日聖誕禮語」擺Pop Up。\n\n今次，我們會帶來多個人氣日本精品咖啡品牌，包括Muu COFFEE\n酒珈琲、Mel Coffee 、Fuglen Coffee 、YOUMECA及CAFEC 濾紙，還會有更多牌子推出，仲會以會場限定優惠價推出，等大家一同感受日本烘焙咖啡的極致。\n\n今次我們會帶以下咖啡豆同大家見面\nFUGLEN COFFEE TOKYO\nMuu COFFEE\nMel Coffee\nYOUMECA\nCAFEC\n\n日期：01/12 - 28/12\n地點：坑口一田超市（將軍澳坑口東港城2樓）\n優惠：所有咖啡豆及掛耳包均2件9折；3件85折，不需同款，可一併計算。\n\n#m3coffee #森山珈琲 #坑口一田 #日本烘焙咖啡豆專門店",
+      "post_url": null,
+      "posted_at": "2026-12-01T06:43:57.000Z",
+      "price_text": "2件9折、3件85折",
+      "source_key": "threads-search",
+      "source_name": "Threads @m3cnz",
+      "store": "M3 Coffee"
     },
     {
       "category": "超市",
@@ -13948,38 +13980,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @maychan8114",
       "store": "hopegoo"
-    },
-    {
-      "category": "零售",
-      "detail": "禮盒包裝+$10；滿$199包平郵、滿$299包智能櫃，數量有限售完即止",
-      "ends_at": null,
-      "id": 2490,
-      "is_ad": true,
-      "is_new": false,
-      "item": "兩戴式愛心耳環（ER026）",
-      "post_text": "💛 𝐓𝐫𝐞𝐚𝐭 𝐘𝐨𝐮𝐫𝐬𝐞𝐥𝐟 𝐰𝐢𝐭𝐡 𝐚 𝐋𝐢𝐭𝐭𝐥𝐞 𝐆𝐨𝐥𝐝 ✨\n還在找一款每天戴都不會膩的耳環嗎？這對「一物兩戴」愛心耳圈絕對要收藏！🥰\n\n圓潤的金色小愛心扣在經典耳圈上，低調散發溫柔光澤；想走極簡路線時，只需輕輕拆下愛心，立刻變身百搭素圈。無論是獎勵自己，還是加購禮盒送給閨蜜都非常貼心 🎁💖\n趁著優惠價，快為首飾盒添置新成員吧！👇\n💎 限定優惠資訊\n▪️ 款式：兩戴式愛心耳環（ER026）\n▪️ 優惠價：HKD $88（原價 HKD $138）\n▪️ 禮盒包裝：+$10 即可升級送禮禮盒\n🚚 免運優惠\n▪️ 滿 $199 包平郵 ｜ 滿 $299 包智能櫃\n🛒 立即 DM 留貨｜數量有限，售完即止\n#accessories #ring #earring #necklace #loveyourself xye openingsale crystals jewelrygram giftideas hkgirls ootdhk finejewelry 輕珠寶 純銀耳環 閨蜜禮物 聖誕禮物 送禮之選 香港小店 韓風穿搭 耳圈",
-      "post_url": null,
-      "posted_at": "2026-11-30T16:32:11.000Z",
-      "price_text": "優惠價HKD$88（原價HKD$138）",
-      "source_key": "threads-search",
-      "source_name": "Threads @xye_accessories",
-      "store": "xye_accessories"
-    },
-    {
-      "category": "其他",
-      "detail": "電動車／汽油車、新車／舊車、P牌司機適用；只限新投保客戶",
-      "ends_at": "2026-12-31",
-      "id": 2508,
-      "is_ad": true,
-      "is_new": false,
-      "item": "汽車保險全保／P牌出車保險",
-      "post_text": "買車可以慢慢揀，車保唔好拖。 🚘\n.\n而家透過 motor.hk 成功投保\n全保 / P牌出車保險，\n即送 $200 超市禮券 🛒\n.\n適用車主包括：\n— 電動車 / 汽油車\n— 新車 / 舊車\n— P牌司機\n.\n想知保費大概幾多？\n想比較下有冇更慳嘅選擇？\n即上 motor.hk 索取初步報價。\n🔗 https://www.motor.hk\n💬 WhatsApp：https://wa.me/85266001448\n.\n.\n.\n優惠只限新投保客戶，至2026年12月31日止，並受條款及細則約束。\n保險業監管局牌照號碼：FA1155\n.\n#汽車保險 #車保優惠 #全保優惠 #P牌出車 #香港司機 #motorhk",
-      "post_url": null,
-      "posted_at": "2026-11-30T16:08:07.000Z",
-      "price_text": "成功投保即送$200超市禮券",
-      "source_key": "threads-search",
-      "source_name": "Threads @now_insurance",
-      "store": "motor.hk"
     }
   ]
 }
