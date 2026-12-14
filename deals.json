@@ -1,17 +1,17 @@
 {
-  "totalLive": 848,
+  "totalLive": 847,
   "categoryCounts": {
-    "其他": 182,
+    "其他": 183,
     "網購": 56,
     "超市": 179,
     "零售": 289,
-    "食肆": 142
+    "食肆": 140
   },
-  "bestDiscountPct": 94,
-  "todayNew": 0,
+  "bestDiscountPct": 90,
+  "todayNew": 3,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-13T21:06:08.357Z",
-  "syncedAt": "2026-12-14T07:01:19+08:00",
+  "lastUpdatedAt": "2026-12-13T23:05:25.595Z",
+  "syncedAt": "2026-12-14T09:02:01+08:00",
   "deals": [
     {
       "category": "其他",
@@ -31,6 +31,22 @@
     },
     {
       "category": "其他",
+      "detail": "最快5分鐘線上開戶；活動期至2026年12月31日23:59",
+      "ends_at": "2026-12-31",
+      "id": 4601,
+      "is_ad": true,
+      "is_new": true,
+      "item": "開戶獎賞：港幣定存加息券（1個月+25%年利率）及英偉達（NVDA）股票",
+      "post_text": "開立大象銀行賬戶，享高達 HKD 1,180 獎賞 🎁\n最快 5 分鐘線上開戶，開戶即享獎賞。\n好友獎賞包括：\n• 港幣定存加息券：1 個月 +25% 年利率\n• 英偉達（NVDA）股票 HKD 150\n推薦碼：45IKCH\nhttps://app.elebank.com/airstarbank-h5/mgmInvitee?invite=eyJjIjoiNDVJS0NIIiwicyI6MTc5NjA5NzYwMDAwMCwiZSI6MTc5ODczMjc5OTAwMH0\n活動期至 2026年12月31日 23:59\n受條款及細則約束。\n#大象銀行 #開戶優惠 #定存 #理財 #著數優惠",
+      "post_url": "https://www.threads.com/@tony.clw/post/Dg5hulCEdU_",
+      "posted_at": "2026-12-13T18:30:44.000Z",
+      "price_text": "高達 HKD 1,180 獎賞（NVDA股票 HKD 150）",
+      "source_key": "threads-search",
+      "source_name": "Threads @tony.clw",
+      "store": "大象銀行"
+    },
+    {
+      "category": "其他",
       "detail": "新客戶填推薦碼開戶；帖主推薦碼，屬廣告",
       "ends_at": null,
       "id": 4589,
@@ -41,6 +57,22 @@
       "post_url": null,
       "posted_at": "2026-12-13T17:38:16.000Z",
       "price_text": "20% p.a.加息券，利息約HK$833",
+      "source_key": "threads-search",
+      "source_name": "Threads @tony.clw",
+      "store": "平安數字銀行"
+    },
+    {
+      "category": "其他",
+      "detail": "新客戶填推薦碼開戶",
+      "ends_at": null,
+      "id": 4602,
+      "is_ad": true,
+      "is_new": true,
+      "item": "新客戶20% p.a.加息券（1個月可存HK50,000，利息約HK833）及存入HKD20,000享HK200現金回贈",
+      "post_text": "20% 加息券，1 個月可存 5 萬，即袋約 $833，仲要係港元定期… 唔擺真係對唔住自己 🥹💸\n\n平安數字銀行新客戶填推薦碼開戶：\n• 20% p.a. 加息券，1 個月可存 HK50,000 ➡️ 利息約 HK833！\n• 存入 HKD20,000 仲可享 HK200 現金回贈🎉🎉\n\n我嘅經驗之談：平安定期利息通常都高過其他幾間；呢檔 20 厘港元定期值得開嚟備用，開戶大概 10 分鐘。\n\n📲 ❤️開戶記得填推薦碼：8IKHA5\n（填咗先有回贈同解鎖 20% 年利率㗎～）\n👉https://mobilebanking.pingandb.com/h5/mgm.html#/mgeBeRecommenderNew?referralCode=8IKHA5&activityCode=A202611300001\n\n#理財 #香港定存 #被動收入 #平安數字銀行 #聽數優惠",
+      "post_url": "https://www.threads.com/@tony.clw/post/Dg5buTgkf-i",
+      "posted_at": "2026-12-13T17:38:16.000Z",
+      "price_text": "20%加息券，利息約$833；現金回贈HK200",
       "source_key": "threads-search",
       "source_name": "Threads @tony.clw",
       "store": "平安數字銀行"
@@ -169,6 +201,22 @@
       "post_url": null,
       "posted_at": "2026-12-13T12:42:31.000Z",
       "price_text": "買1送1，平均$32枝",
+      "source_key": "threads-search",
+      "source_name": "Threads @jetso.meow",
+      "store": "Sasa"
+    },
+    {
+      "category": "零售",
+      "detail": "Sasa獨家，12月14-27日",
+      "ends_at": "2026-12-27",
+      "id": 4603,
+      "is_ad": false,
+      "is_new": true,
+      "item": "Canmake眼線筆買1送1",
+      "post_text": "Canmake眼線筆買1送1‼️‼️\n\nSasa獨家，12月14-27日 \n平均$32枝‼️\n\n印象中上次做係舊年12月，我自己覺得係好用的，同日本價錢差唔多，所以快啲買啦～\n\nFollow @jetso.meow 更多優惠資訊",
+      "post_url": "https://www.threads.com/@jetso.meow/post/Dg454IFE8Q1",
+      "posted_at": "2026-12-13T12:42:31.000Z",
+      "price_text": "平均$32枝",
       "source_key": "threads-search",
       "source_name": "Threads @jetso.meow",
       "store": "Sasa"
@@ -5470,6 +5518,22 @@
       "store": "上環永安 Staub專櫃"
     },
     {
+      "category": "其他",
+      "detail": "經lookurcard申請；優惠期至12月31日",
+      "ends_at": "2026-12-31",
+      "id": 3871,
+      "is_ad": true,
+      "is_new": false,
+      "item": "迎新優惠（批卡後額外送HK$500超市禮券）",
+      "post_text": "手上無sim credit card 又想申請返一張?\n而家經lookurcard申請做緊額外迎新優惠\n優惠期去到12月31日號‼️\n批卡後額外送HK$500超市禮券\n仲等?啱嘅就快啲申請啦\n👉申請連結: https://bit.ly/4z3JimV\n🗒️迎新表格: lookurcard.com/sim-credit-form/",
+      "post_url": null,
+      "posted_at": "2026-12-07T15:09:18.000Z",
+      "price_text": "送HK$500超市禮券",
+      "source_key": "threads-search",
+      "source_name": "Threads @lookurcard",
+      "store": "sim Credit Card"
+    },
+    {
       "category": "食肆",
       "detail": "用sim Credit Card埋單；適用元朗同銅鑼灣實體店；每間每階段回贈上限$200（食夠$400封頂），12月份第2階段；需先登記後簽賬",
       "ends_at": null,
@@ -5500,22 +5564,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @lookurcard",
       "store": "魚一壽司／Wooo"
-    },
-    {
-      "category": "其他",
-      "detail": "經lookurcard申請；優惠期至12月31日",
-      "ends_at": "2026-12-31",
-      "id": 3871,
-      "is_ad": true,
-      "is_new": false,
-      "item": "迎新優惠（批卡後額外送HK$500超市禮券）",
-      "post_text": "手上無sim credit card 又想申請返一張?\n而家經lookurcard申請做緊額外迎新優惠\n優惠期去到12月31日號‼️\n批卡後額外送HK$500超市禮券\n仲等?啱嘅就快啲申請啦\n👉申請連結: https://bit.ly/4z3JimV\n🗒️迎新表格: lookurcard.com/sim-credit-form/",
-      "post_url": null,
-      "posted_at": "2026-12-07T15:09:18.000Z",
-      "price_text": "送HK$500超市禮券",
-      "source_key": "threads-search",
-      "source_name": "Threads @lookurcard",
-      "store": "sim Credit Card"
     },
     {
       "category": "其他",
@@ -13230,22 +13278,6 @@
       "store": "大家樂"
     },
     {
-      "category": "超市",
-      "detail": "會場限定優惠價；12月1-28日",
-      "ends_at": "2026-12-28",
-      "id": 2619,
-      "is_ad": true,
-      "is_new": false,
-      "item": "日本精品咖啡豆及掛耳包",
-      "post_text": "『M3 Coffee 坑口東港城一田 Pop-up』\n\n由即日起至12月28日，M3 會到將軍澳坑口東港城一田超市「一田冬日聖誕禮語」擺Pop Up。\n\n今次，我們會帶來多個人氣日本精品咖啡品牌，包括Muu COFFEE\n酒珈琲、Mel Coffee 、Fuglen Coffee 、YOUMECA及CAFEC 濾紙，還會有更多牌子推出，仲會以會場限定優惠價推出，等大家一同感受日本烘焙咖啡的極致。\n\n今次我們會帶以下咖啡豆同大家見面\nFUGLEN COFFEE TOKYO\nMuu COFFEE\nMel Coffee\nYOUMECA\nCAFEC\n\n日期：01/12 - 28/12\n地點：坑口一田超市（將軍澳坑口東港城2樓）\n優惠：所有咖啡豆及掛耳包均2件9折；3件85折，不需同款，可一併計算。\n\n#m3coffee #森山珈琲 #坑口一田 #日本烘焙咖啡豆專門店",
-      "post_url": "https://www.threads.com/@m3cnz/post/DgZXTd_HV9L",
-      "posted_at": "2026-12-01T06:43:57.000Z",
-      "price_text": "2件9折、3件85折",
-      "source_key": "threads-search",
-      "source_name": "Threads @m3cnz",
-      "store": "M3 Coffee（坑口東港城一田Pop-up）"
-    },
-    {
       "category": "零售",
       "detail": "坑口東港城一田超市Pop-up，01/12至28/12，會場限定優惠價",
       "ends_at": "2026-12-28",
@@ -13260,6 +13292,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @m3cnz",
       "store": "M3 Coffee"
+    },
+    {
+      "category": "超市",
+      "detail": "會場限定優惠價；12月1-28日",
+      "ends_at": "2026-12-28",
+      "id": 2619,
+      "is_ad": true,
+      "is_new": false,
+      "item": "日本精品咖啡豆及掛耳包",
+      "post_text": "『M3 Coffee 坑口東港城一田 Pop-up』\n\n由即日起至12月28日，M3 會到將軍澳坑口東港城一田超市「一田冬日聖誕禮語」擺Pop Up。\n\n今次，我們會帶來多個人氣日本精品咖啡品牌，包括Muu COFFEE\n酒珈琲、Mel Coffee 、Fuglen Coffee 、YOUMECA及CAFEC 濾紙，還會有更多牌子推出，仲會以會場限定優惠價推出，等大家一同感受日本烘焙咖啡的極致。\n\n今次我們會帶以下咖啡豆同大家見面\nFUGLEN COFFEE TOKYO\nMuu COFFEE\nMel Coffee\nYOUMECA\nCAFEC\n\n日期：01/12 - 28/12\n地點：坑口一田超市（將軍澳坑口東港城2樓）\n優惠：所有咖啡豆及掛耳包均2件9折；3件85折，不需同款，可一併計算。\n\n#m3coffee #森山珈琲 #坑口一田 #日本烘焙咖啡豆專門店",
+      "post_url": "https://www.threads.com/@m3cnz/post/DgZXTd_HV9L",
+      "posted_at": "2026-12-01T06:43:57.000Z",
+      "price_text": "2件9折、3件85折",
+      "source_key": "threads-search",
+      "source_name": "Threads @m3cnz",
+      "store": "M3 Coffee（坑口東港城一田Pop-up）"
     },
     {
       "category": "超市",
@@ -13516,70 +13564,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @john4mwilliamswnti",
       "store": "高德"
-    },
-    {
-      "category": "其他",
-      "detail": "灣仔合和商場；聽日10點開搶",
-      "ends_at": null,
-      "id": 2554,
-      "is_ad": false,
-      "is_new": false,
-      "item": "聖誕甜品彈床連冰雪樂園雪屋套票",
-      "post_text": "$12 嗰陣我以為自己睇錯個零🤣\n灣仔合和商場歡樂天地，聖誕甜品彈床連冰雪樂園雪屋套票\n原價$208，而家$12/組，細路放電一流\n聽日10點開搶，留言有link",
-      "post_url": "https://www.threads.com/t/DgYv-pIiIXL",
-      "posted_at": "2026-12-01T01:00:33.000Z",
-      "price_text": "$12/組（原價$208）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkplayandtravel",
-      "store": "歡樂天地"
-    },
-    {
-      "category": "食肆",
-      "detail": "優惠碼PANDADEAL；適用香港壽司郎全線分店；外賣自取12月9日起",
-      "ends_at": null,
-      "id": 2555,
-      "is_ad": false,
-      "is_new": false,
-      "item": "foodpanda外賣",
-      "post_text": "📬：：【郵宇賞快遞・壽司郎限時優優】\n\n🍣 壽司郎 × foodpanda 12月限定優惠來啦！最高有55折！🔥\n\n今日（12月1日）起，喺 foodpanda 叫壽司郎外賣，結帳時輸入優惠碼【 PANDADEAL 】即享以下折扣：\n\n🛵 外送優惠（12月1日 星期二起）\n▫️ 消費滿 $200 即享 55折（最高減 $100）\n🛍️ 外賣自取（12月9日 星期三起）\n▫️ 消費滿 $100 即享 7折（最高減 $30）\n\n⚠️ 溫馨提示：\n▪️ 適用於香港壽司郎全線分店\n▪️ 優惠數量有限，先到先得，送／售完即止",
-      "post_url": "https://www.threads.com/t/DgYvQ2dkzIc",
-      "posted_at": "2026-12-01T00:54:04.000Z",
-      "price_text": "外送滿$200享55折（最高減$100），外賣自取滿$100享7折（最高減$30）",
-      "source_key": "threads-search",
-      "source_name": "Threads @mailaversehk",
-      "store": "壽司郎"
-    },
-    {
-      "category": "食肆",
-      "detail": "西環萬怡酒店；港鐵香港大學站行約8分鐘",
-      "ends_at": null,
-      "id": 2556,
-      "is_ad": false,
-      "is_new": false,
-      "item": "海鮮自助晚餐",
-      "post_text": "放工想同朋友鬆一鬆，吹吹水飲返餐啤就啱呢間 🍺\n西環萬怡 MoMo Café 海鮮自助晚餐買一送一，星期一至四兩位 $718，平均每位 $359（原價 $658）。\n晚市任食生蠔，仲有生啤任飲、法式龍蝦湯、三文魚威靈頓咁多道主題菜式。\n甜品有 12 款 Mövenpick 雪糕，食到最後都有驚喜。\n已經開賣，由港鐵香港大學站行過去大約 8 分鐘 🦪🚶\n香港自助餐 #自助餐優惠 #抵食 #西環 #萬怡酒店",
-      "post_url": "https://www.threads.com/t/DgYu1AgjKla",
-      "posted_at": "2026-12-01T00:50:25.000Z",
-      "price_text": "買一送一，星期一至四兩位$718，平均每位$359（原價$658）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkweekendgo",
-      "store": "MoMo Café"
-    },
-    {
-      "category": "零售",
-      "detail": "眼影棒009 Diamond",
-      "ends_at": null,
-      "id": 2557,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Timephoria產品",
-      "post_text": "✨前排試咗支 Timephoria 眼影棒，質地真係好到癲！✨呢期屈臣氏做特價真係要買！👀 一塗上手就勁 Bling🙈 唔使整污糟隻手，懶人恩物🎄 聖誕同年尾 party 打扮啱晒！\n \n💥 優惠快閃：🛍️ 買任何 Timephoria 產品 +$69即換到！💰 同品牌買滿 $288 再減 $50\n計返超抵呀🔥 快啲去Watson買啦！私心大推009 Diamond!!!",
-      "post_url": "https://www.threads.com/t/DgYuOUcEzNF",
-      "posted_at": "2026-12-01T00:44:59.000Z",
-      "price_text": "買滿$288再減$50；買任何Timephoria產品+$69即換",
-      "source_key": "threads-search",
-      "source_name": "Threads @jetso.super",
-      "store": "屈臣氏"
     }
   ]
 }
