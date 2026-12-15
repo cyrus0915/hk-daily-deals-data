@@ -1,18 +1,34 @@
 {
-  "totalLive": 851,
+  "totalLive": 852,
   "categoryCounts": {
     "其他": 193,
     "網購": 58,
     "超市": 178,
-    "零售": 288,
+    "零售": 289,
     "食肆": 134
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 1,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-15T19:03:29.474Z",
-  "syncedAt": "2026-12-16T05:02:23+08:00",
+  "lastUpdatedAt": "2026-12-15T21:04:27.676Z",
+  "syncedAt": "2026-12-16T07:00:49+08:00",
   "deals": [
+    {
+      "category": "零售",
+      "detail": "工展會優先獨家發售特別版款式，展銷期至4/1/2027",
+      "ends_at": "2027-01-04",
+      "id": 4788,
+      "is_ad": false,
+      "is_new": true,
+      "item": "Staub精選貨品，包括玫瑰粉色16cm飯鍋、3件裝14cm圓形燉鍋",
+      "post_text": "一年一度嘅工展會又嚟喇🤩\n法國Staub多款精選貨品低至2折起\n\n🔥工展會優先獨家發售特別版款式🔥\n\n💥Staub x Buster and Punch💥\n💥玫瑰粉色16cm飯鍋💥\n💥3件裝14cm圓形燉鍋💥\n\n優惠著數不能盡錄，快啲入嚟睇下有咩心水貨品🤗🤗\n(展銷期至4/1/2027)",
+      "post_url": "https://facebook.com/groups/391103825097210/permalink/2230738564467051/",
+      "posted_at": "2026-12-15T19:15:11.000Z",
+      "price_text": "低至2折起",
+      "source_key": "391103825097210",
+      "source_name": "HKTVmall・惠康・百佳報料群",
+      "store": "法國Staub（工展會）"
+    },
     {
       "category": "超市",
       "detail": null,
