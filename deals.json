@@ -1,17 +1,17 @@
 {
-  "totalLive": 852,
+  "totalLive": 853,
   "categoryCounts": {
     "其他": 193,
     "網購": 58,
-    "超市": 178,
-    "零售": 289,
-    "食肆": 134
+    "超市": 176,
+    "零售": 293,
+    "食肆": 133
   },
   "bestDiscountPct": 90,
-  "todayNew": 1,
+  "todayNew": 4,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-15T21:04:27.676Z",
-  "syncedAt": "2026-12-16T07:00:49+08:00",
+  "lastUpdatedAt": "2026-12-15T23:03:53.645Z",
+  "syncedAt": "2026-12-16T09:01:10+08:00",
   "deals": [
     {
       "category": "零售",
@@ -19,7 +19,7 @@
       "ends_at": "2027-01-04",
       "id": 4788,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "Staub精選貨品，包括玫瑰粉色16cm飯鍋、3件裝14cm圓形燉鍋",
       "post_text": "一年一度嘅工展會又嚟喇🤩\n法國Staub多款精選貨品低至2折起\n\n🔥工展會優先獨家發售特別版款式🔥\n\n💥Staub x Buster and Punch💥\n💥玫瑰粉色16cm飯鍋💥\n💥3件裝14cm圓形燉鍋💥\n\n優惠著數不能盡錄，快啲入嚟睇下有咩心水貨品🤗🤗\n(展銷期至4/1/2027)",
       "post_url": "https://facebook.com/groups/391103825097210/permalink/2230738564467051/",
@@ -590,6 +590,22 @@
       "store": "安信EarnMORE銀聯卡"
     },
     {
+      "category": "零售",
+      "detail": null,
+      "ends_at": null,
+      "id": 4795,
+      "is_ad": true,
+      "is_new": true,
+      "item": "摺疊床褥／椰棕床褥床墊（包送貨）",
+      "post_text": "(Wbbuy)摺疊床褥 椰棕床褥 床墊 單人床墊 雙人床褥 可收納床褥 加厚床褥 棕櫚床墊 包送貨#傢俱 #傢俬 #傢俬店 #床垫 #furniture #傢俬設計 #家居 #家具 \n\n過千款傢俬等你挑選，兩件95折優惠，立即選購\n\n#家具 #傢俱 #傢俬  #木家具 #平價傢俬 #香港買賣 #傢俬店 #香港傢俬 #梳化 #床 #儲物櫃 #書櫃 #置物櫃 #電視櫃 #電腦桌 #書架 #收納架 #鞋櫃 #Furniture",
+      "post_url": "https://facebook.com/groups/1011675959766407/permalink/1861094904824504/",
+      "posted_at": "2026-12-15T05:03:27.000Z",
+      "price_text": "兩件95折",
+      "source_key": "1011675959766407",
+      "source_name": "減價優惠情報組 JetsoSuper",
+      "store": "Wbbuy"
+    },
+    {
       "category": "其他",
       "detail": "另有$138/$168/$198計劃，轉台送$800-$1,000手機禮券；優惠截止到12月尾",
       "ends_at": null,
@@ -607,6 +623,38 @@
     },
     {
       "category": "零售",
+      "detail": null,
+      "ends_at": null,
+      "id": 4796,
+      "is_ad": true,
+      "is_new": true,
+      "item": "電腦椅／辦公椅／電競椅（包送貨）",
+      "post_text": "(Wbbuy)電腦椅 辦公椅 電競椅 老闆椅 大班椅 旋轉椅 工作椅 靠背椅 可躺辦公椅 包送貨 #傢俱 #傢俬 #furniture #傢俬訂造 #椅子 #傢俬店 #電腦椅 #辦公椅 \n\n過千款傢俬等你挑選，兩件95折優惠，立即選購\n\n#家具 #傢俱 #傢俬  #木家具 #平價傢俬 #香港買賣 #傢俬店 #香港傢俬 #梳化 #床 #儲物櫃 #書櫃 #置物櫃 #電視櫃 #電腦桌 #書架 #收納架 #鞋櫃 #Furniture",
+      "post_url": "https://facebook.com/groups/1011675959766407/permalink/1861093821491279/",
+      "posted_at": "2026-12-15T05:01:38.000Z",
+      "price_text": "兩件95折",
+      "source_key": "1011675959766407",
+      "source_name": "減價優惠情報組 JetsoSuper",
+      "store": "Wbbuy"
+    },
+    {
+      "category": "零售",
+      "detail": null,
+      "ends_at": null,
+      "id": 4797,
+      "is_ad": true,
+      "is_new": true,
+      "item": "鋼製五斗櫃／抽屜櫃／收納櫃（包送貨）",
+      "post_text": "(Wbbuy)鋼製五斗櫃 抽屜櫃 鐵皮櫃 收納櫃 儲物櫃 置物櫃 雜物櫃 鋼製抽屜櫃 床頭櫃 衣服收納櫃 餐邊櫃 防塵置物櫃 靠墻櫃 床邊櫃 梳化邊櫃 包送貨 #傢俱 #傢俬 #furniture \n\n過千款傢俬等你挑選，兩件95折優惠，立即選購\n\n#家具 #傢俱 #傢俬  #木家具 #平價傢俬 #香港買賣 #傢俬店 #香港傢俬 #梳化 #床 #儲物櫃 #書櫃 #置物櫃 #電視櫃 #電腦桌 #書架 #收納架 #鞋櫃 #Furniture",
+      "post_url": "https://facebook.com/groups/1011675959766407/permalink/1861093018158026/",
+      "posted_at": "2026-12-15T05:00:07.000Z",
+      "price_text": "兩件95折",
+      "source_key": "1011675959766407",
+      "source_name": "減價優惠情報組 JetsoSuper",
+      "store": "Wbbuy"
+    },
+    {
+      "category": "零售",
       "detail": "佐敦白加士街13-15號Y Centre 11樓",
       "ends_at": null,
       "id": 4730,
@@ -620,6 +668,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @natural_heart_place",
       "store": "煦心館"
+    },
+    {
+      "category": "零售",
+      "detail": null,
+      "ends_at": null,
+      "id": 4798,
+      "is_ad": true,
+      "is_new": true,
+      "item": "移動電視機架／帶抽屜電視櫃（包送貨）",
+      "post_text": "(Wbbuy)移動電視機架 帶抽屜電視櫃 顯示器架 屏幕架 電視機櫃 帶轆電視架 電視機支架 金屬電視架 視聽櫃 娛樂櫃架 包送貨 #傢俱 #傢俬 #電視櫃 #家居 #傢俬店 #furniture \n\n過千款傢俬等你挑選，兩件95折優惠，立即選購\n\n#家具 #傢俱 #傢俬  #木家具 #平價傢俬 #香港買賣 #傢俬店 #香港傢俬 #梳化 #床 #儲物櫃 #書櫃 #置物櫃 #電視櫃 #電腦桌 #書架 #收納架 #鞋櫃 #Furniture",
+      "post_url": "https://facebook.com/groups/1011675959766407/permalink/1861091874824807/",
+      "posted_at": "2026-12-15T04:58:25.000Z",
+      "price_text": "兩件95折",
+      "source_key": "1011675959766407",
+      "source_name": "減價優惠情報組 JetsoSuper",
+      "store": "Wbbuy"
     },
     {
       "category": "其他",
@@ -6974,22 +7038,6 @@
       "store": "上環永安 Staub專櫃"
     },
     {
-      "category": "食肆",
-      "detail": "用sim Credit Card埋單；適用元朗同銅鑼灣實體店；每間每階段回贈上限$200（食夠$400封頂），12月份第2階段；需先登記後簽賬",
-      "ends_at": null,
-      "id": 3870,
-      "is_ad": false,
-      "is_new": false,
-      "item": "壽司（指定餐廳）",
-      "post_text": "🍣 魚一壽司 + Wooo 變相半價！\n用sim Credit Card 埋單\n呢兩間指定餐廳有高達50%回贈推廣\n12月份優惠第2 階段要最後衝刺‼️\n\n⚠️優惠一定要登記⚠️先登記後簽賬⚠️\n每間每階段各賺盡 $200 回贈(食夠 $400 封頂)\n兩間加埋每階段 $400 就係回贈上限\n\n💡lookurcard幫你拆解TNC 伏位\n魚一壽司適用於元朗同銅鑼灣實體店\n簽賬唔計電子錢包同第三方外賣平台\n同日同卡有多筆簽賬只計金額最高嗰一單",
-      "post_url": null,
-      "posted_at": "2026-12-07T15:09:18.000Z",
-      "price_text": "50%回贈（變相半價）",
-      "source_key": "threads-search",
-      "source_name": "Threads @lookurcard",
-      "store": "魚一壽司"
-    },
-    {
       "category": "其他",
       "detail": "經lookurcard申請；優惠期至12月31日",
       "ends_at": "2026-12-31",
@@ -7004,6 +7052,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @lookurcard",
       "store": "sim Credit Card"
+    },
+    {
+      "category": "食肆",
+      "detail": "用sim Credit Card埋單；適用元朗同銅鑼灣實體店；每間每階段回贈上限$200（食夠$400封頂），12月份第2階段；需先登記後簽賬",
+      "ends_at": null,
+      "id": 3870,
+      "is_ad": false,
+      "is_new": false,
+      "item": "壽司（指定餐廳）",
+      "post_text": "🍣 魚一壽司 + Wooo 變相半價！\n用sim Credit Card 埋單\n呢兩間指定餐廳有高達50%回贈推廣\n12月份優惠第2 階段要最後衝刺‼️\n\n⚠️優惠一定要登記⚠️先登記後簽賬⚠️\n每間每階段各賺盡 $200 回贈(食夠 $400 封頂)\n兩間加埋每階段 $400 就係回贈上限\n\n💡lookurcard幫你拆解TNC 伏位\n魚一壽司適用於元朗同銅鑼灣實體店\n簽賬唔計電子錢包同第三方外賣平台\n同日同卡有多筆簽賬只計金額最高嗰一單",
+      "post_url": null,
+      "posted_at": "2026-12-07T15:09:18.000Z",
+      "price_text": "50%回贈（變相半價）",
+      "source_key": "threads-search",
+      "source_name": "Threads @lookurcard",
+      "store": "魚一壽司"
     },
     {
       "category": "食肆",
@@ -13596,54 +13660,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @rain_rain_p",
       "store": "百佳"
-    },
-    {
-      "category": "食肆",
-      "detail": "活動從今天開始",
-      "ends_at": null,
-      "id": 2934,
-      "is_ad": false,
-      "is_new": false,
-      "item": "星冰樂",
-      "post_text": "幫各位先衝了 星巴克買星冰樂送軟餅乾活動從今天開始喔",
-      "post_url": null,
-      "posted_at": "2026-12-02T10:30:38.000Z",
-      "price_text": "買星冰樂送軟餅乾",
-      "source_key": "threads-search",
-      "source_name": "Threads @1y0qi0n0",
-      "store": "星巴克"
-    },
-    {
-      "category": "超市",
-      "detail": "",
-      "ends_at": null,
-      "id": 2935,
-      "is_ad": false,
-      "is_new": false,
-      "item": "即食雞胸（日本進口若雞）",
-      "post_text": "挑戰最平增肌減脂brunch\n2隻蛋+1片即食雞胸\n十幾蚊搞掂!\n唔洗俾幾十蚊去食快餐店d劣質雞肉\n呢個真日本進口\n真100% 日本國產若雞\n五款味可以一星期輪住食\n冇諗過原來即食雞胸都可以做到咁入味\n超爆驚喜\n有時百佳仲會做優惠$39.9/3件！",
-      "post_url": null,
-      "posted_at": "2026-12-02T10:30:38.000Z",
-      "price_text": "$39.9/3件",
-      "source_key": "threads-search",
-      "source_name": "Threads @wtifwtif",
-      "store": "百佳"
-    },
-    {
-      "category": "超市",
-      "detail": "常溫保存；到期日2027年1月20日",
-      "ends_at": null,
-      "id": 2867,
-      "is_ad": false,
-      "is_new": false,
-      "item": "日本霧島山麓牛乳 200ml",
-      "post_text": "🎄 聖誕囤貨情報｜日本霧島山麓牛乳 $7.9/盒！ 🥛✨\n行過松本清見到呢款九州霧島山麓 200ml 做緊特價，$7.9 就有交易（平時超市散買要 $10-$12，連買原箱平均都要十蚊盒）！😍\n最正係可以常溫保存，帶出街定放喺屋企隨時飲都超方便～雖然寫住特價，但睇過日期去到出年 1 月 20 號先到期，聖誕、新年假期日日飲都完全飲得切！🎅🏻🎁\n數量睇落唔算太多，有飲開呢隻或者屋企有細路要入貨嘅朋友，經過記得望望喇～🏃🏻‍♀️💨\n\n#松本清 #香港著數 #超市優惠 #日本牛奶 #霧島山麓牛乳 #親子日常 #精明消費",
-      "post_url": "https://www.threads.com/@qq_piggy.0716/post/DgcOKyYIEy-",
-      "posted_at": "2026-12-02T09:21:51.000Z",
-      "price_text": "特價$7.9/盒（平時$10-$12）",
-      "source_key": "threads-search",
-      "source_name": "Threads @qq_piggy.0716",
-      "store": "松本清"
     }
   ]
 }
