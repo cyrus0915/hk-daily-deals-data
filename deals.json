@@ -1,18 +1,50 @@
 {
   "totalLive": 855,
   "categoryCounts": {
-    "其他": 195,
+    "其他": 196,
     "網購": 58,
     "超市": 175,
-    "零售": 293,
+    "零售": 292,
     "食肆": 134
   },
   "bestDiscountPct": 90,
-  "todayNew": 1,
+  "todayNew": 2,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-16T07:05:10.742Z",
-  "syncedAt": "2026-12-16T17:00:20+08:00",
+  "lastUpdatedAt": "2026-12-16T09:04:00.384Z",
+  "syncedAt": "2026-12-16T19:01:34+08:00",
   "deals": [
+    {
+      "category": "其他",
+      "detail": null,
+      "ends_at": null,
+      "id": 4836,
+      "is_ad": false,
+      "is_new": true,
+      "item": "跨年夜半日門票（12月31日除夕夜，下午3點入場玩到晚上10點）",
+      "post_text": "除夕百零蚊就入到海洋公園，下午 3 點入場，仲可以玩到晚上 10 點！\n\n香港海洋公園推出跨年夜半日門票買一送一優惠，12 月 31 日除夕夜入場，兩位只需 HK$215（原價 HK$430），人均 HK$107 咋！",
+      "post_url": "https://www.threads.com/@runhotel.hk/post/DhAOywJliBx",
+      "posted_at": "2026-12-16T09:00:04.000Z",
+      "price_text": "買一送一，兩位HK$215（原價HK$430），人均HK$107",
+      "source_key": "threads-search",
+      "source_name": "Threads @runhotel.hk",
+      "store": "香港海洋公園"
+    },
+    {
+      "category": "超市",
+      "detail": "至12月17日",
+      "ends_at": "2026-12-17",
+      "id": 4837,
+      "is_ad": false,
+      "is_new": true,
+      "item": "灣仔碼頭彩虹水晶湯圓",
+      "post_text": "12月16日星期三著數：美心只限今日7折，KFC早鳥今日到期\n• 美心 — 只限今日，逾50個品牌限時7折，部分優惠要用Eatizen電子券\n• KFC — 只限今日，聖誕派對套餐早鳥85折，人均62元起\n• 朗廷酒店 — KKday自助午餐買一送一，646元起2位，今日12時已開售，預訂至12月22日\n• 7-Eleven — 維他檸檬茶500毫升指定支裝買一送一，平均6.8元支，至12月29日\n• 必勝客 — 聖誕派對套餐85折，網上輸入PHEB15（8人餐除外），至12月20日\n• 惠康 — 灣仔碼頭彩虹水晶湯圓13元包（原價33元），至12月17日\nSave低傳俾今晚一齊食飯嘅朋友；追蹤我，每日下午睇邊間今日最抵，唔使周圍搵。",
+      "post_url": "https://www.threads.com/@hongkong.daily11/post/DhAMPKoExBC",
+      "posted_at": "2026-12-16T08:37:50.000Z",
+      "price_text": "13元包（原價33元）",
+      "source_key": "threads-search",
+      "source_name": "Threads @hongkong.daily11",
+      "store": "惠康"
+    },
     {
       "category": "零售",
       "detail": "灣仔合和屈臣氏",
@@ -163,7 +195,7 @@
       "ends_at": null,
       "id": 4831,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "自助餐買一送一",
       "post_text": "佢個嘢又壞咗，今日kkday 12點有尖沙咀朗廷自助餐買一送一，最早25號可以用，日頭同夜晚菜式有少少唔同，午餐有威靈頓牛扒，晚餐有蒜蓉粉絲蒸龍蝦🫡￼",
       "post_url": "https://facebook.com/groups/186837112479756/permalink/1669227434240709/",
@@ -13660,38 +13692,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @hk_stationerylo",
       "store": "文具佬"
-    },
-    {
-      "category": "零售",
-      "detail": "數量有限、售完即止，可郵寄或門市取貨",
-      "ends_at": null,
-      "id": 2836,
-      "is_ad": true,
-      "is_new": false,
-      "item": "超抵價精選T恤（CHOCOOLATE、FINGERCROXX、IZZUE、FIVE CM）",
-      "post_text": "💥 i.t 超抵價精選T恤 | 低至$79⚡\n✨$79 / $89 / $99 專區任你揀！\n\n人氣品牌包括:CHOCOOLATE、FINGERCROXX、IZZUE及FIVE CM😍😍😍​\n\n快啲tag朋友一齊夾單掃貨啦～🚀\n\n💥 不定時會加新貨品，密切留意\n\n數量有限、售完即止！\n\n🚚 可郵寄或於門市取貨\n\n📦SHOP NOW👇🏻\n\n http://hk.iteshop.com/sit/all/graphic-tee-collection?tscode=affhr_hk10070967&utm_source=retail&utm_medium=itesell_FastTSS26_6189\n\n#ITeSHOP #iTeShop730 #折扣 #減價 #大減價 #優惠 #discount #promotion",
-      "post_url": "https://facebook.com/groups/499964309314902/permalink/1131647866146540/",
-      "posted_at": "2026-12-02T13:32:52.000Z",
-      "price_text": "低至$79（$79／$89／$99專區）",
-      "source_key": "499964309314902",
-      "source_name": "超市優惠關注組（Loee）",
-      "store": "i.t"
-    },
-    {
-      "category": "超市",
-      "detail": "即時報料，最後一箱啱啱拆埋",
-      "ends_at": null,
-      "id": 2844,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Lay's薯片",
-      "post_text": "黃埔AEON即時，$5一包lays薯片，最後一箱啱啱拆埋😍",
-      "post_url": null,
-      "posted_at": "2026-12-02T13:29:13.000Z",
-      "price_text": "$5/包",
-      "source_key": "threads-search",
-      "source_name": "Threads @bigmouthgirlife",
-      "store": "AEON（黃埔）"
     }
   ]
 }
