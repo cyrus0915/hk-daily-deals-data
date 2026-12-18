@@ -1,18 +1,50 @@
 {
-  "totalLive": 780,
+  "totalLive": 783,
   "categoryCounts": {
     "其他": 183,
     "網購": 51,
     "超市": 151,
-    "零售": 274,
+    "零售": 277,
     "食肆": 121
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 3,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-18T19:05:11.847Z",
-  "syncedAt": "2026-12-19T05:00:45+08:00",
+  "lastUpdatedAt": "2026-12-18T21:08:47.100Z",
+  "syncedAt": "2026-12-19T07:03:16+08:00",
   "deals": [
+    {
+      "category": "零售",
+      "detail": "有效期至2026-12-19 23:00 HKT",
+      "ends_at": "2026-12-19",
+      "id": 5082,
+      "is_ad": true,
+      "is_new": true,
+      "item": "PMG 67 EPQ 廈門勸業銀行伍分（約1940年，Pick# S1656）",
+      "post_text": "🔥今日限時優惠🔥\nPMG 67 EPQ 廈門勸業銀行 伍分（約1940年，Pick# S1656）\n\n原價 $380\n限時優惠價 $220\n\n有效期至 2026-12-19 星期六 23:00 HKT\n\n公開連結：https://hongxcollections.com/v/ltlm6qp8nzTC3z-MdCVDyKuiZJUTA27nndBZYz8qfPc",
+      "post_url": "https://www.threads.com/@hongxcollections/post/DhGfgNKD8-i",
+      "posted_at": "2026-12-18T19:21:40.000Z",
+      "price_text": "限時優惠價$220（原價$380）",
+      "source_key": "threads-search",
+      "source_name": "Threads @hongxcollections",
+      "store": "Hongx Collections"
+    },
+    {
+      "category": "零售",
+      "detail": "佐敦；請whatsapp預約",
+      "ends_at": null,
+      "id": 5083,
+      "is_ad": true,
+      "is_new": true,
+      "item": "婚紗減價（搬舖sale最後兩日）",
+      "post_text": "悠長假期？悠長（減）價期就真😂\n\n啲演員拎個喼去邊我就唔肯定，但如果你都有個咁大既喼就最啱拎來Afterglow 度掃婚紗～\n\n由年中搬舖開始做sale ，做埋今個weekend 最後兩日，呢半年既減價真係夠晒悠長😜 \n\n💰 $880-4800\n📍 佐敦\n\n請whatsapp 預約\n\nPS 謝謝幫我掌鏡既兩位busker @tszlik21 siena.3.28",
+      "post_url": "https://www.threads.com/@afterglow_wedding/post/DhGZvZgEi8Y",
+      "posted_at": "2026-12-18T18:39:20.000Z",
+      "price_text": "$880-4800",
+      "source_key": "threads-search",
+      "source_name": "Threads @afterglow_wedding",
+      "store": "Afterglow"
+    },
     {
       "category": "零售",
       "detail": "聖誕限時優惠",
@@ -540,6 +572,22 @@
       "source_key": "threads-search",
       "source_name": "Threads @g.f_fun",
       "store": "惠康"
+    },
+    {
+      "category": "零售",
+      "detail": "今日萬寧88折",
+      "ends_at": null,
+      "id": 5084,
+      "is_ad": false,
+      "is_new": true,
+      "item": "高露潔美白牙膏牙刷set",
+      "post_text": "今日萬寧又有 88 折 🎉🎉\n上次畀 threads 友燒到高露潔支美白牙膏\n話超强去漬，好多年既漬都去到，但撞正忙住買唔到打折🥹\n今朝見到萬寧有出牙膏牙刷set！\n趁88折即刻衝去買咗 set 試下，順便買多 set 留嚟聖誕抽獎🎁\n計落 $110 一set咋，超抵\n好彩係牙膏成$119.9嗰陣未買🤣",
+      "post_url": "https://www.threads.com/@koko_wy_lo/post/DhE_W9cke5S",
+      "posted_at": "2026-12-18T05:21:18.000Z",
+      "price_text": "88折後$110一set（牙膏曾售$119.9）",
+      "source_key": "threads-search",
+      "source_name": "Threads @koko_wy_lo",
+      "store": "萬寧"
     },
     {
       "category": "食肆",
