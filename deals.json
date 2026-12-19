@@ -1,17 +1,17 @@
 {
-  "totalLive": 782,
+  "totalLive": 780,
   "categoryCounts": {
     "其他": 182,
-    "網購": 51,
+    "網購": 50,
     "超市": 151,
-    "零售": 278,
+    "零售": 277,
     "食肆": 120
   },
   "bestDiscountPct": 90,
   "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-19T01:05:19.366Z",
-  "syncedAt": "2026-12-19T11:00:30+08:00",
+  "lastUpdatedAt": "2026-12-19T03:05:03.770Z",
+  "syncedAt": "2026-12-19T13:02:19+08:00",
   "deals": [
     {
       "category": "零售",
@@ -12492,38 +12492,6 @@
       "source_key": "supermarketoffer",
       "source_name": "超市優惠關注組",
       "store": "Green Price"
-    },
-    {
-      "category": "網購",
-      "detail": "日本全國可用；順豐自取或速遞上門免運費；數量有限",
-      "ends_at": null,
-      "id": 3359,
-      "is_ad": false,
-      "is_new": false,
-      "item": "中國聯通8日上網卡（11GB高速數據）",
-      "post_text": "一年飛幾次嘅人，最怕就係出發前一晚先發現張數據卡唔夠用😩\n\n中國聯通8日上網卡，11GB高速數據，日本全國都收得到。原價唔平，而家HK$20就買到，一張搞掂成個trip。\n\n買定幾張擺喺屋企，幾時出發都唔使急。順豐自取或者速遞上門都可以，免運費📦\n\n數量有限，搶唔到仲有HK$100／4張，一樣抵！\n\n去 HopeGoo App 搜尋欄輸入【LUCKYCY】就搵到",
-      "post_url": null,
-      "posted_at": "2026-12-05T03:01:52.000Z",
-      "price_text": "HK$20；HK$100／4張",
-      "source_key": "threads-search",
-      "source_name": "Threads @ksrgcbpn1794912287",
-      "store": "HopeGoo"
-    },
-    {
-      "category": "零售",
-      "detail": "染髮後洗頭前後噴，修復鎖色",
-      "ends_at": null,
-      "id": 3360,
-      "is_ad": false,
-      "is_new": false,
-      "item": "血紅素鎖色系列水油噴霧",
-      "post_text": "我第一次聽血紅素鎖色系列，但見呢隻好似近排好多人講，\r\n試咗又真係幾surprise！\n\n一擠出嚟見佢黑黑地色仲以為咩事😂 原來加咗血紅素係幫手修復同鎖色，我依家染完頭，洗頭前同洗頭後都噴一噴 個色都keep到好實淨。\n\n最正係支水油噴霧，朝早搖勻一噴個頭即刻蓬鬆返唔會貼實頭皮，摸落仲好順滑又唔油膩。\n\n啱啱行過屈臣氏見到做緊接近半價，加埋都係百零蚊，性價比勁高!!!",
-      "post_url": null,
-      "posted_at": "2026-12-05T03:01:16.000Z",
-      "price_text": "接近半價，百零蚊",
-      "source_key": "threads-search",
-      "source_name": "Threads @koko_wy_lo",
-      "store": "屈臣氏"
     }
   ]
 }
