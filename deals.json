@@ -1,17 +1,17 @@
 {
-  "totalLive": 743,
+  "totalLive": 742,
   "categoryCounts": {
     "其他": 179,
     "網購": 50,
     "超市": 137,
     "零售": 258,
-    "食肆": 119
+    "食肆": 118
   },
   "bestDiscountPct": 90,
-  "todayNew": 1,
+  "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-19T21:08:27.858Z",
-  "syncedAt": "2026-12-20T07:03:08+08:00",
+  "lastUpdatedAt": "2026-12-19T23:05:44.620Z",
+  "syncedAt": "2026-12-20T09:00:40+08:00",
   "deals": [
     {
       "category": "食肆",
@@ -35,7 +35,7 @@
       "ends_at": null,
       "id": 5176,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "Fujifilm X-T5連一鏡一卡兩電套裝",
       "post_text": "若果你係一個新嘅用家，我會建議你係xt30iii同xt5到考慮。首先x100vi外型真係好靚，但你接唔接受到單一枝鏡頭一個視角走天涯，之後x100系列嘅優點你用唔用得上，即係hybrid ovf同鏡間快門，若果以上皆否嘅就得番你銀包夠唔夠厚同佢係未一台好靚嘅頸鏈係動機。\nXm5係一台好好嘅相機，一台我保留落嚟旅行做後備或者輕巧套裝用嘅優質機仔，但閹割多小小但好全面，尤其粒電池勁好多。\n而xt50我無用過唔多評論，但香港dcfever做緊xt5連一鏡一卡兩電都係10899hkd，依個價已經好抵，仲平過你諗個啲入門機加鏡，而xt5重小小但好全面，尤其粒電池勁好多。\n再到之後xe5都係啱你嘅好選擇。\n我見解係一部換鏡機開始會係最好，花多啲預算係鏡頭學習唔同嘅視角係最好嘅經驗。x100系列大概係比熟習影相開始深入個份信仰嘅相機嚟，你拎部xm5加番枝23f2都可以影到好相。",
       "post_url": "https://www.threads.com/@instaxsavage/post/DhI57qHkz6d",
@@ -11884,22 +11884,6 @@
       "source_key": "1011675959766407",
       "source_name": "減價優惠情報組 JetsoSuper",
       "store": "COKE+"
-    },
-    {
-      "category": "食肆",
-      "detail": "尖沙咀；海鮮塔或點心塔，加招牌前菜、主菜同甜品；放題90分鐘，2位起訂；手作威靈頓牛柳任食",
-      "ends_at": null,
-      "id": 3549,
-      "is_ad": false,
-      "is_new": false,
-      "item": "三層架海陸空放題",
-      "post_text": "同朋友約食放題都想搵啲唔同嘅？🥐 尖沙咀享慢煮意 Fast Gourmet 三層架海陸空放題，有海鮮塔或點心塔，加招牌前菜、主菜同甜品，而家人均 $349（原價 $698）就食到 😋 招牌流心牛角包同埋即開海鮮塔都話題十足，仲有手作威靈頓牛柳任食 🦞 放題入座起計 90 分鐘，2 位就可以訂，同朋友去啱晒 🍽️",
-      "post_url": null,
-      "posted_at": "2026-12-05T23:00:15.000Z",
-      "price_text": "人均$349（原價$698）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkweekendgo",
-      "store": "享慢煮意 Fast Gourmet"
     }
   ]
 }
