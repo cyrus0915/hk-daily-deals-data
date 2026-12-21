@@ -1,18 +1,34 @@
 {
-  "totalLive": 713,
+  "totalLive": 712,
   "categoryCounts": {
     "其他": 169,
     "網購": 45,
     "超市": 146,
-    "零售": 235,
-    "食肆": 118
+    "零售": 236,
+    "食肆": 116
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 1,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-20T21:04:52.891Z",
-  "syncedAt": "2026-12-21T07:02:31+08:00",
+  "lastUpdatedAt": "2026-12-20T23:08:19.376Z",
+  "syncedAt": "2026-12-21T08:59:35+08:00",
   "deals": [
+    {
+      "category": "零售",
+      "detail": "WhatsApp落單",
+      "ends_at": "2026-12-31",
+      "id": 5318,
+      "is_ad": true,
+      "is_new": true,
+      "item": "CGB防脫三件套（洗頭水、護髮素、精華）／精華",
+      "post_text": "你有冇發現，瞓得差嗰幾日，洗頭甩多咗，頭皮又油又痕？\n\n頭髮生長，夜晚先係黃金時間。瞓覺嗰陣，頭皮血液循環好，毛囊先吸收到營養。瞓唔夠，壓力大，毛囊收縮，頭髮就甩。\n\n點樣瞓好啲，頭髮先好啲？\n1. 11 點前瞓，唔好捱夜\n2. 瞓前唔好撳電話，藍光會令你瞓唔深\n3. 洗頭水溫唔好太熱，37 度左右就夠\n4. 用 CGB 防脫洗頭水，輕輕按摩頭皮 60 秒，等毛囊放鬆\n\nCGB 防脫三件套，洗頭水、護髮素、精華，意大利配方，防脫、控油、滋養毛囊。\n三件套 HK$768，聖誕買兩套送一套 HK$1,536 共三套，至 12 月 31 日。\n精華買一送一，HK$498 兩支。\nWhatsApp 落單：9689 4699 \nwww.cgbbeautycare.com\n\n你最近瞓得好唔好？留言話我知。\n\n#CGB #防脫 #瞓覺 #頭皮護理",
+      "post_url": "https://www.threads.com/@cgbgroup/post/DhMBScGlHf2",
+      "posted_at": "2026-12-20T22:52:51.000Z",
+      "price_text": "三件套HK$768，買兩套送一套HK$1,536共三套；精華買一送一HK$498兩支",
+      "source_key": "threads-search",
+      "source_name": "Threads @cgbgroup",
+      "store": "CGB"
+    },
     {
       "category": "其他",
       "detail": "只限今日2:30AM-10:00AM，先book先得，WhatsApp 4473 8690",
@@ -11388,38 +11404,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @anahkftm",
       "store": "Uber"
-    },
-    {
-      "category": "食肆",
-      "detail": "尖沙咀龍堡國際園林閣，九龍公園旁",
-      "ends_at": null,
-      "id": 3755,
-      "is_ad": false,
-      "is_new": false,
-      "item": "自助午餐（冰鎮海鮮、刺身、雪花蟹腳、翡翠螺、南非蟹鉗）",
-      "post_text": "尖沙咀龍堡國際園林閣，同朋友或拍檔想嘆個悠閒午餐就啱。🌿\n自助午餐主打冰鎮海鮮同刺身，雪花蟹腳、翡翠螺、南非蟹鉗都有齊。🦐\n兩位午餐 $358，平均每位 $179（原價 $328）。😋\n九龍公園旁，食完仲可以散吓步。🙂\n香港自助餐 #自助餐優惠 #抵食 #尖沙咀 #龍堡國際",
-      "post_url": "https://www.threads.com/@hkweekendgo/post/Dgn-_FVDu_2",
-      "posted_at": "2026-12-06T23:00:13.000Z",
-      "price_text": "$358／兩位（原價$328／位）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkweekendgo",
-      "store": "龍堡國際（尖沙咀）"
-    },
-    {
-      "category": "食肆",
-      "detail": "西貢WM酒店WM咖啡廳",
-      "ends_at": null,
-      "id": 3754,
-      "is_ad": false,
-      "is_new": false,
-      "item": "自助晚餐（冰鎮海鮮、生蠔、蟹腳、蟹粉小籠包、安格斯斧頭扒、片皮鴨）",
-      "post_text": "想帶屋企人去西貢嘆世界，呢間幾啱。🌊\nWM咖啡廳主打冰鎮海鮮，生蠔、蟹腳、蟹粉小籠包任點，仲有即切安格斯斧頭扒同片皮鴨。🦀🍖\n晚餐兩位 $838（原價 $1536），落地玻璃窗邊食邊睇日落。🌅\n已經開賣，想去快手啲。😋\n香港自助餐 #自助餐優惠 #抵食 #西貢 #WM酒店",
-      "post_url": "https://www.threads.com/@hkplaytravelgo/post/Dgn-_HHDGUy",
-      "posted_at": "2026-12-06T23:00:12.000Z",
-      "price_text": "$838／兩位（原價$1536）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkplaytravelgo",
-      "store": "WM酒店（西貢）"
     }
   ]
 }
