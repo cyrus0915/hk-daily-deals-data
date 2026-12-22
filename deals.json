@@ -1,17 +1,17 @@
 {
-  "totalLive": 653,
+  "totalLive": 652,
   "categoryCounts": {
     "其他": 151,
     "網購": 43,
     "超市": 139,
-    "零售": 222,
+    "零售": 221,
     "食肆": 98
   },
   "bestDiscountPct": 90,
   "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-22T15:05:57.603Z",
-  "syncedAt": "2026-12-23T01:00:20+08:00",
+  "lastUpdatedAt": "2026-12-22T17:05:06.661Z",
+  "syncedAt": "2026-12-23T03:00:06+08:00",
   "deals": [
     {
       "category": "零售",
@@ -1230,22 +1230,6 @@
       "store": "AEON"
     },
     {
-      "category": "超市",
-      "detail": "HKTVmall秒殺價",
-      "ends_at": null,
-      "id": 5305,
-      "is_ad": false,
-      "is_new": false,
-      "item": "TEAZEN蘋果醋秒殺",
-      "post_text": "食開嘅唔好喺萬寧買 TEAZEN 蘋果醋 貴咁多‼️\n萬寧 HK$159 vs HKTVmall 秒殺 HK$105，計埋星期二再 85 折 = HK$89.3\n平咗成 HK$70，差唔多夠買多一盒🙂‍↕️\n老實講，你哋買嘢會唔會格價？定係方便大晒？🤔",
-      "post_url": null,
-      "posted_at": "2026-12-20T16:21:02.000Z",
-      "price_text": "HK$105，星期二再85折=HK$89.3（萬寧HK$159）",
-      "source_key": "threads-search",
-      "source_name": "Threads @chantal.jj",
-      "store": "HKTVmall"
-    },
-    {
       "category": "網購",
       "detail": null,
       "ends_at": null,
@@ -1257,6 +1241,22 @@
       "post_url": "https://www.threads.com/@chantal.jj/post/DhLUcxmk17M",
       "posted_at": "2026-12-20T16:21:02.000Z",
       "price_text": "秒殺 HK$105，星期二再85折 HK$89.3（萬寧 HK$159）",
+      "source_key": "threads-search",
+      "source_name": "Threads @chantal.jj",
+      "store": "HKTVmall"
+    },
+    {
+      "category": "超市",
+      "detail": "HKTVmall秒殺價",
+      "ends_at": null,
+      "id": 5305,
+      "is_ad": false,
+      "is_new": false,
+      "item": "TEAZEN蘋果醋秒殺",
+      "post_text": "食開嘅唔好喺萬寧買 TEAZEN 蘋果醋 貴咁多‼️\n萬寧 HK$159 vs HKTVmall 秒殺 HK$105，計埋星期二再 85 折 = HK$89.3\n平咗成 HK$70，差唔多夠買多一盒🙂‍↕️\n老實講，你哋買嘢會唔會格價？定係方便大晒？🤔",
+      "post_url": null,
+      "posted_at": "2026-12-20T16:21:02.000Z",
+      "price_text": "HK$105，星期二再85折=HK$89.3（萬寧HK$159）",
       "source_key": "threads-search",
       "source_name": "Threads @chantal.jj",
       "store": "HKTVmall"
@@ -10444,22 +10444,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @w.wfoodie",
       "store": "惠康"
-    },
-    {
-      "category": "零售",
-      "detail": null,
-      "ends_at": null,
-      "id": 4086,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Dr. Althea、BOH、Numbuzin、Sungboon Editor等韓國護膚品",
-      "post_text": "橄欖年輕係咪黐咗線！定Sephora 都陪佢一齊痴線🙂‍↔️🙂‍↔️🙂‍↔️\n岩岩碌碌下Sephora ，見到有一大堆野50% off! \n包括左Dr. Althea, BOH, Numbuzin, Sungboon Editor\n\n掃完歐美嘢開始掃韓國嘢🙈🙈🙈 買嚟pack做聖誕禮物交換都抵！",
-      "post_url": null,
-      "posted_at": "2026-12-08T15:57:22.000Z",
-      "price_text": "50% off",
-      "source_key": "threads-search",
-      "source_name": "Threads @shana_tung",
-      "store": "Sephora"
     }
   ]
 }
