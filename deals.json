@@ -1,17 +1,17 @@
 {
-  "totalLive": 652,
+  "totalLive": 650,
   "categoryCounts": {
     "其他": 151,
     "網購": 43,
-    "超市": 139,
+    "超市": 138,
     "零售": 221,
-    "食肆": 98
+    "食肆": 97
   },
   "bestDiscountPct": 90,
   "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-22T17:05:06.661Z",
-  "syncedAt": "2026-12-23T03:00:06+08:00",
+  "lastUpdatedAt": "2026-12-22T19:05:12.196Z",
+  "syncedAt": "2026-12-23T05:00:21+08:00",
   "deals": [
     {
       "category": "零售",
@@ -1230,22 +1230,6 @@
       "store": "AEON"
     },
     {
-      "category": "網購",
-      "detail": null,
-      "ends_at": null,
-      "id": 5290,
-      "is_ad": false,
-      "is_new": false,
-      "item": "TEAZEN 蘋果醋",
-      "post_text": "食開嘅唔好喺萬寧買 TEAZEN 蘋果醋 貴咁多‼️\n萬寧 HK$159 vs HKTVmall 秒殺 HK$105，計埋星期二再 85 折 = HK$89.3\n平咗成 HK$70，差唔多夠買多一盒🙂‍↕️\n老實講，你哋買嘢會唔會格價？定係方便大晒？🤔",
-      "post_url": "https://www.threads.com/@chantal.jj/post/DhLUcxmk17M",
-      "posted_at": "2026-12-20T16:21:02.000Z",
-      "price_text": "秒殺 HK$105，星期二再85折 HK$89.3（萬寧 HK$159）",
-      "source_key": "threads-search",
-      "source_name": "Threads @chantal.jj",
-      "store": "HKTVmall"
-    },
-    {
       "category": "超市",
       "detail": "HKTVmall秒殺價",
       "ends_at": null,
@@ -1257,6 +1241,22 @@
       "post_url": null,
       "posted_at": "2026-12-20T16:21:02.000Z",
       "price_text": "HK$105，星期二再85折=HK$89.3（萬寧HK$159）",
+      "source_key": "threads-search",
+      "source_name": "Threads @chantal.jj",
+      "store": "HKTVmall"
+    },
+    {
+      "category": "網購",
+      "detail": null,
+      "ends_at": null,
+      "id": 5290,
+      "is_ad": false,
+      "is_new": false,
+      "item": "TEAZEN 蘋果醋",
+      "post_text": "食開嘅唔好喺萬寧買 TEAZEN 蘋果醋 貴咁多‼️\n萬寧 HK$159 vs HKTVmall 秒殺 HK$105，計埋星期二再 85 折 = HK$89.3\n平咗成 HK$70，差唔多夠買多一盒🙂‍↕️\n老實講，你哋買嘢會唔會格價？定係方便大晒？🤔",
+      "post_url": "https://www.threads.com/@chantal.jj/post/DhLUcxmk17M",
+      "posted_at": "2026-12-20T16:21:02.000Z",
+      "price_text": "秒殺 HK$105，星期二再85折 HK$89.3（萬寧 HK$159）",
       "source_key": "threads-search",
       "source_name": "Threads @chantal.jj",
       "store": "HKTVmall"
@@ -10412,38 +10412,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @rachelman412",
       "store": "銅鑼灣SOGO"
-    },
-    {
-      "category": "食肆",
-      "detail": null,
-      "ends_at": "2027-01-01",
-      "id": 4038,
-      "is_ad": false,
-      "is_new": false,
-      "item": "自助晚餐",
-      "post_text": "馬哥孛羅香港酒店自助晚餐現正低至8折 🍽️\nHK$619 食到（原價HK$688）\n折扣唔算勁，但即日起開售、彈性用到2027年1月1號🌃\n想搵間靚景自助餐臨時聚餐都啱\n香港自助餐 #自助餐優惠 #抵食 #馬哥孛羅酒店",
-      "post_url": null,
-      "posted_at": "2026-12-08T19:00:15.000Z",
-      "price_text": "HK$619（原價HK$688），低至8折",
-      "source_key": "threads-search",
-      "source_name": "Threads @hktraveljetso",
-      "store": "馬哥孛羅香港酒店"
-    },
-    {
-      "category": "超市",
-      "detail": null,
-      "ends_at": null,
-      "id": 4039,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Godiva排裝朱古力",
-      "post_text": "唔知係咪因為臨近聖誕惠康朱古力勁平！\n平時godiva 排裝 50蚊減到$32。\n今次見到呢款十蚊三粒，買黎試試佢😋\n\n食評😬 整體都好脆身，入面堅果都好脆口， 雙重朱古力偏甜，建議可以試下榛子口味（貨架賣晒🥲） 。 我形容佢係 進階版嘅金莎， 個人冇特別鍾意或者覺得特別好食，我覺得試一次就夠喇。\n\n#自費餐飲 #惠康優惠 #朱古力 #godiva #hkfoodie",
-      "post_url": null,
-      "posted_at": "2026-12-08T17:09:03.000Z",
-      "price_text": "$32（原價$50）；另有朱古力十蚊三粒",
-      "source_key": "threads-search",
-      "source_name": "Threads @w.wfoodie",
-      "store": "惠康"
     }
   ]
 }
