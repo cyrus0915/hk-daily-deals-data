@@ -1,17 +1,17 @@
 {
-  "totalLive": 614,
+  "totalLive": 611,
   "categoryCounts": {
-    "其他": 143,
+    "其他": 142,
     "網購": 43,
     "超市": 136,
-    "零售": 209,
-    "食肆": 83
+    "零售": 208,
+    "食肆": 82
   },
   "bestDiscountPct": 90,
   "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-23T15:05:03.776Z",
-  "syncedAt": "2026-12-24T01:03:25+08:00",
+  "lastUpdatedAt": "2026-12-23T17:03:31.521Z",
+  "syncedAt": "2026-12-24T03:00:23+08:00",
   "deals": [
     {
       "category": "其他",
@@ -9788,54 +9788,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @hktelecomstreet",
       "store": "CSL"
-    },
-    {
-      "category": "食肆",
-      "detail": "hopegoo app輸入優惠碼50OFFNY；$12.5可買到5塊西餅",
-      "ends_at": null,
-      "id": 4173,
-      "is_ad": false,
-      "is_new": false,
-      "item": "$25現金券（全場可用）",
-      "post_text": "偷偷地講個秘密你知！係hopegoo app輸入50OFFNY可以用12.5買到聖安娜餅25蚊現金券！全場可用！12.5就可以買到5塊西餅！勁抵！",
-      "post_url": "https://www.threads.com/@tsem12669/post/Dgu4dFCGHAy",
-      "posted_at": "2026-12-09T15:17:41.000Z",
-      "price_text": "$12.5買$25現金券",
-      "source_key": "threads-search",
-      "source_name": "Threads @tsem12669",
-      "store": "聖安娜餅屋"
-    },
-    {
-      "category": "其他",
-      "detail": "13:30至20:00",
-      "ends_at": null,
-      "id": 4185,
-      "is_ad": false,
-      "is_new": false,
-      "item": "唱K星期三半價",
-      "post_text": "有冇人明去neway就係要唱舊嘅廣東歌先有feel\n想講宜家星期三半價係勁平 \n$80一位仲要係13:30比我哋唱到20:00\n但係音響真係麻麻地同埋好少歌揀",
-      "post_url": null,
-      "posted_at": "2026-12-09T15:17:01.000Z",
-      "price_text": "星期三半價$80一位",
-      "source_key": "threads-search",
-      "source_name": "Threads @suzu327",
-      "store": "Neway"
-    },
-    {
-      "category": "零售",
-      "detail": "Size 38/40；順豐到付，韓國直送",
-      "ends_at": null,
-      "id": 4162,
-      "is_ad": true,
-      "is_new": false,
-      "item": "Wave Quilting短版羽絨揹包套裝",
-      "post_text": "🔥大癲🔥\n📍原價$23xx → 減價🧡$579˚⋆｡♡˚\n\nMarie Claire🤩真係好快斷貨\n🤦🏼‍♀️買到都未必一定有貨\n真心減到癲🔥\n🏷️ 웨이브 퀼팅 숏패딩 가방 세트✨\n\n🖇️Size：38/40✅\n\n📦順豐到付，韓國直送，放心入手！\n\n‪·͜· ❤︎📥‬入group 睇實新貨→ https://chat.whatsapp.com/BowCBKmzlq1I8f3PMAobTS?mode\n\n✌🏻 ̖́-🩷直接落單搵→ https://wa.me/85261352605\n\n🌱Fanpage更新一樣快✨https://www.facebook.com/share/1KDMRhw2Ez/?mibextid\n\n#韓國代購 #韓系穿撘  #限時減價 #韓國直送",
-      "post_url": "https://www.threads.com/@ysiny_store/post/Dgu3A1xE5rk",
-      "posted_at": "2026-12-09T15:05:05.000Z",
-      "price_text": "原價$23xx→減價$579",
-      "source_key": "threads-search",
-      "source_name": "Threads @ysiny_store",
-      "store": "Marie Claire"
     }
   ]
 }
