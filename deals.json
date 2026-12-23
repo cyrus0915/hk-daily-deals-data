@@ -1,18 +1,50 @@
 {
   "totalLive": 650,
   "categoryCounts": {
-    "其他": 155,
+    "其他": 154,
     "網購": 42,
-    "超市": 139,
-    "零售": 220,
-    "食肆": 94
+    "超市": 138,
+    "零售": 221,
+    "食肆": 95
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 2,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-22T23:09:43.119Z",
-  "syncedAt": "2026-12-23T08:59:53+08:00",
+  "lastUpdatedAt": "2026-12-23T01:07:35.378Z",
+  "syncedAt": "2026-12-23T11:00:51+08:00",
   "deals": [
+    {
+      "category": "食肆",
+      "detail": "資料更新至12月23日 07:59",
+      "ends_at": null,
+      "id": 5497,
+      "is_ad": false,
+      "is_new": true,
+      "item": "海鮮半自助午餐",
+      "post_text": "約人食海景午餐，今次唔使扮大方\nHarlan's海鮮半自助午餐買一送一\n⭐ $318/2位（平均$159/位）\n資料更新至12月23日 07:59。\n星期三，捱多兩日就聖誕～",
+      "post_url": "https://www.threads.com/@jitso.hunter/post/DhRZkSjk-kz",
+      "posted_at": "2026-12-23T01:01:16.000Z",
+      "price_text": "買一送一 $318/2位（平均$159/位）",
+      "source_key": "threads-search",
+      "source_name": "Threads @jitso.hunter",
+      "store": "Harlan's"
+    },
+    {
+      "category": "零售",
+      "detail": "新年清貨優惠，留言「現貨」；滿 HK$5,800 免運費",
+      "ends_at": "2027-01-15",
+      "id": 5498,
+      "is_ad": true,
+      "is_new": true,
+      "item": "ML-P802 行政檯",
+      "post_text": "ML-P802 行政檯｜現貨行政檯 HK$4,888 起\n\n今年 Budget 仲有剩，聖誕前落單，年底前入到數。\n\nFSC 認證木材、E0 級低甲醛板，入伙即用無異味。落單後最快 7 日內送貨及專業安裝（由簽約 + 全數付款起計）。現貨唔改尺寸、顏色、款式。\n\n買 2 張 HK$9,776 起，滿 HK$5,800 免運費，安裝另計；買 3 張 HK$14,664 起，滿 HK$12,000 包運輸 + 專業安裝。\n\n新年清貨優惠：留言「現貨」，全單九折，滿 HK$12,000 先用得。優惠期至 2027 年 1 月 15 日。\n\n留言「現貨」，或者 WhatsApp 5248 1254 索取現貨庫存表。\n\n現貨辦公傢俬 #行政檯 #清Budget #7日送裝 #TimberWork",
+      "post_url": "https://www.threads.com/@timberwork88/post/DhRYtHJj56t",
+      "posted_at": "2026-12-23T00:53:46.000Z",
+      "price_text": "HK$4,888起；全單九折（滿 HK$12,000）",
+      "source_key": "threads-search",
+      "source_name": "Threads @timberwork88",
+      "store": "TimberWork"
+    },
     {
       "category": "其他",
       "detail": null,
@@ -10380,38 +10412,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @sweetieoneding",
       "store": "Alipay"
-    },
-    {
-      "category": "超市",
-      "detail": null,
-      "ends_at": null,
-      "id": 4067,
-      "is_ad": false,
-      "is_new": false,
-      "item": "茶包20個＋Peter Rabbit杯",
-      "post_text": "燒到我▓ $98蚊有20個茶包，一隻Peter rabbit嘅杯▓\n\n▓百佳有售",
-      "post_url": null,
-      "posted_at": "2026-12-09T00:31:00.000Z",
-      "price_text": "$98",
-      "source_key": "threads-search",
-      "source_name": "Threads @wkamood",
-      "store": "百佳"
-    },
-    {
-      "category": "其他",
-      "detail": null,
-      "ends_at": null,
-      "id": 4068,
-      "is_ad": false,
-      "is_new": false,
-      "item": "打車首單",
-      "post_text": "🎯 有冇試過企喺街邊，望住個錶，心諗「死啦，得返15分鐘」？\n\n呢種時候，等的士等到燥底都未上到車。\n\n聽講高德而家喺香港有新客著數：首單1折，最多減HK$80。入埋個隱藏code【CY801】，仲有$150券包攞。\n\n計落條數，Call車隨時平過搭地鐵。\n\n遲到扣人工之前，記得撳個掣叫車，唔好再等運到。",
-      "post_url": null,
-      "posted_at": "2026-12-09T00:01:45.000Z",
-      "price_text": "首單1折，最多減HK$80（另有$150券包，code CY801）",
-      "source_key": "threads-search",
-      "source_name": "Threads @angelstar82747",
-      "store": "高德"
     }
   ]
 }
