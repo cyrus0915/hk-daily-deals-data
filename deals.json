@@ -1,17 +1,17 @@
 {
-  "totalLive": 585,
+  "totalLive": 581,
   "categoryCounts": {
-    "其他": 142,
+    "其他": 140,
     "網購": 37,
     "超市": 128,
-    "零售": 190,
+    "零售": 188,
     "食肆": 88
   },
   "bestDiscountPct": 90,
   "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-24T17:06:33.880Z",
-  "syncedAt": "2026-12-25T01:09:22+08:00",
+  "lastUpdatedAt": "2026-12-24T19:03:57.281Z",
+  "syncedAt": "2026-12-25T05:00:15+08:00",
   "deals": [
     {
       "category": "食肆",
@@ -9308,70 +9308,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @familykidcat",
       "store": "犇殿台灣火鍋"
-    },
-    {
-      "category": "零售",
-      "detail": "買滿$1088包智能櫃",
-      "ends_at": null,
-      "id": 4296,
-      "is_ad": true,
-      "is_new": false,
-      "item": "聖誕系列",
-      "post_text": "-HEY!HABI!- 聖誕系列🎄\n限時優惠！\n買一件即減$15，買兩件共減$50！\n另外買滿$1088再包智能櫃💁🏻‍♀️\n-如有任何問題，本店設有最終決定權-\n-本店沒有與任何品牌合作，產品標籤和版權屬版權方所有-",
-      "post_url": null,
-      "posted_at": "2026-12-10T18:42:07.000Z",
-      "price_text": "買一件減$15，買兩件共減$50",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkbuyer_lam",
-      "store": "HEY!HABI!"
-    },
-    {
-      "category": "其他",
-      "detail": "包括港幣定存加息券（1個月+25%年利率）及英偉達股票HKD 150；須用推薦碼45IKCH",
-      "ends_at": "2026-12-31",
-      "id": 4297,
-      "is_ad": true,
-      "is_new": false,
-      "item": "開立大象銀行賬戶獎賞",
-      "post_text": "開立大象銀行賬戶，享高達 HKD 1,180 獎賞 🎁\n最快 5 分鐘線上開戶，開戶即享獎賞。\n好友獎賞包括：\n• 港幣定存加息券：1 個月 +25% 年利率\n• 英偉達（NVDA）股票 HKD 150\n推薦碼：45IKCH\nhttps://app.elebank.com/airstarbank-h5/mgmInvitee?invite=eyJjIjoiNDVJS0NIIiwicyI6MTc5NjA5NzYwMDAwMCwiZSI6MTc5ODczMjc5OTAwMH0\n活動期至 2026年12月31日 23:59\n受條款及細則約束。\n#大象銀行 #開戶優惠 #定存 #理財 #著數優惠",
-      "post_url": null,
-      "posted_at": "2026-12-10T18:35:33.000Z",
-      "price_text": "高達HKD 1,180獎賞",
-      "source_key": "threads-search",
-      "source_name": "Threads @tony.clw",
-      "store": "大象銀行"
-    },
-    {
-      "category": "其他",
-      "detail": "最快5分鐘線上開戶；推薦碼45IKCH",
-      "ends_at": "2026-12-31",
-      "id": 4308,
-      "is_ad": true,
-      "is_new": false,
-      "item": "開戶獎賞",
-      "post_text": "開立大象銀行賬戶，享高達 HKD 1,180 獎賞 🎁\n最快 5 分鐘線上開戶，開戶即享獎賞。\n好友獎賞包括：\n• 港幣定存加息券：1 個月 +25% 年利率\n• 英偉達（NVDA）股票 HKD 150\n推薦碼：45IKCH\nhttps://app.elebank.com/airstarbank-h5/mgmInvitee?invite=eyJjIjoiNDVJS0NIIiwicyI6MTc5NjA5NzYwMDAwMCwiZSI6MTc5ODczMjc5OTAwMH0\n活動期至 2026年12月31日 23:59\n受條款及細則約束。\n#大象銀行 #開戶優惠 #定存 #理財 #著數優惠",
-      "post_url": "https://www.threads.com/@tony.clw/post/Dgxz5NMkepV",
-      "posted_at": "2026-12-10T18:35:33.000Z",
-      "price_text": "高達HKD 1,180獎賞（港幣定存加息券＋NVDA股票HKD 150）",
-      "source_key": "threads-search",
-      "source_name": "Threads @tony.clw",
-      "store": "大象銀行"
-    },
-    {
-      "category": "零售",
-      "detail": "海港城開倉",
-      "ends_at": null,
-      "id": 4298,
-      "is_ad": false,
-      "is_new": false,
-      "item": "煲及杯碟等廚具（開倉）",
-      "post_text": "由於男朋友超級熱愛煮飯\n一見到LC又開倉即刻仆去買個煲俾佢\n提早當聖誕禮物😆🎁\n佢買多5件減價後再85折，差唔多所有野都計\n覺得唔買煲 去買下啲扮野杯杯碟碟都抵！\n\n(開倉係海港城 自己search la，一搵就有，我自費買非暗廣🙂‍↔️)",
-      "post_url": null,
-      "posted_at": "2026-12-10T17:46:24.000Z",
-      "price_text": "減價後再85折（買多5件）",
-      "source_key": "threads-search",
-      "source_name": "Threads @bee.review.1",
-      "store": "Le Creuset"
     }
   ]
 }
