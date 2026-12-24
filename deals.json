@@ -8,11 +8,27 @@
     "食肆": 88
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 1,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-24T19:03:57.281Z",
-  "syncedAt": "2026-12-25T05:00:15+08:00",
+  "lastUpdatedAt": "2026-12-24T21:07:48.659Z",
+  "syncedAt": "2026-12-25T07:01:39+08:00",
   "deals": [
+    {
+      "category": "食肆",
+      "detail": "葵芳新都會新店，要 join 會員",
+      "ends_at": "2026-12-27",
+      "id": 5641,
+      "is_ad": false,
+      "is_new": true,
+      "item": "會員增值送同額（增$500變$1000買飲品）",
+      "post_text": "葵芳新都會最近開左間silk ，之前飲過都ok，今日去買，佢話join 會員，增值幾多就送幾多，去到27號🧋🧋\n\n增左$500變左有$1000買廢水，希望佢唔好咁快汁，比我用晒d錢🤣",
+      "post_url": "https://www.threads.com/@if.we.align/post/DhV5ZgHkrBJ",
+      "posted_at": "2026-12-24T18:56:18.000Z",
+      "price_text": "增值幾多送幾多",
+      "source_key": "threads-search",
+      "source_name": "Threads @if.we.align",
+      "store": "silk"
+    },
     {
       "category": "食肆",
       "detail": "12月30日12PM開搶，賣到1月5日；1月2日至1月31日適用；彌敦道20號2樓",
@@ -9292,22 +9308,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @hkweekendgo",
       "store": "諾富特東薈城 Essence"
-    },
-    {
-      "category": "食肆",
-      "detail": "12月11日15:00快閃開搶；小童及長者有優惠價",
-      "ends_at": null,
-      "id": 4307,
-      "is_ad": false,
-      "is_new": false,
-      "item": "台灣火鍋x鐵板燒放題（午市二人同行第一位HK$12；晚市日本北海道和牛放題買一送一）",
-      "post_text": "🔥 大角咀犇殿台灣火鍋 x 鐵板燒放題，雙12快閃優惠又嚟！\n午市二人同行，第一位淨係 HK$12，人均 HK$80 就食到「上選赤身牛肉」放題；晚市仲有鐵板燒加持，人均 HK$184 起！想食靚嘢？「日本北海道和牛」放題晚市買一送一，人均 HK$289 起，和牛控梗係要試 🥩\n八款湯底任揀，人氣「日照陽光番茄鳳梨」同「五指毛桃椰子雞」一次過滿足晒！\n👶👵 小童同長者都有優惠價，一樣用得呢個優惠！\n🔥 12 月 11 日 15:00 快閃開搶，記得 set 鬧鐘！\n親子餐廳 #香港美食 #小朋友食乜好 #大角咀 #犇殿台灣火鍋",
-      "post_url": "https://www.threads.com/@familykidcat/post/DgyCmaYDACm",
-      "posted_at": "2026-12-10T20:44:12.000Z",
-      "price_text": "午市人均HK$80；晚市和牛放題買一送一 人均HK$289起",
-      "source_key": "threads-search",
-      "source_name": "Threads @familykidcat",
-      "store": "犇殿台灣火鍋"
     }
   ]
 }
