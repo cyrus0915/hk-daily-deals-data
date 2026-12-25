@@ -1,20 +1,52 @@
 {
   "bestDiscountPct": 90,
   "categoryCounts": {
-    "其他": 139,
+    "其他": 141,
     "網購": 37,
     "超市": 119,
-    "零售": 184,
-    "食肆": 89
+    "零售": 183,
+    "食肆": 88
   },
   "deals": [
+    {
+      "category": "其他",
+      "detail": "帖主推薦碼：45IKCH；活動期至2026年12月31日23:59，受條款及細則約束",
+      "ends_at": "2026-12-31",
+      "id": 5686,
+      "is_ad": true,
+      "is_new": true,
+      "item": "開立賬戶獎賞（港幣定存加息券1個月+25%年利率、英偉達NVDA股票HKD 150）",
+      "post_text": "開立大象銀行賬戶，享高達 HKD 1,180 獎賞 🎁\n最快 5 分鐘線上開戶，開戶即享獎賞。\n好友獎賞包括：\n• 港幣定存加息券：1 個月 +25% 年利率\n• 英偉達（NVDA）股票 HKD 150\n推薦碼：45IKCH\nhttps://app.elebank.com/airstarbank-h5/mgmInvitee?invite=eyJjIjoiNDVJS0NIIiwicyI6MTc5NjA5NzYwMDAwMCwiZSI6MTc5ODczMjc5OTAwMH0\n活動期至 2026年12月31日 23:59\n受條款及細則約束。\n#大象銀行 #開戶優惠 #定存 #理財 #著數優惠",
+      "post_url": "https://www.threads.com/@tony.clw/post/DhYbk2Pn7W3",
+      "posted_at": "2026-12-25T18:33:26.000Z",
+      "price_text": "高達 HKD 1,180 獎賞",
+      "source_key": "threads-search",
+      "source_name": "Threads @tony.clw",
+      "store": "大象銀行"
+    },
+    {
+      "category": "其他",
+      "detail": "酒店巴士高鐵優惠碼2026GGG；另有機票碼FLYGGG、美食玩樂碼50OFFGGG",
+      "ends_at": null,
+      "id": 5687,
+      "is_ad": false,
+      "is_new": true,
+      "item": "用優惠碼買去深圳巴士飛",
+      "post_text": "大癲！有個好大嘅著數要同大家分享！係hopegoo輸入優惠碼買機票高鐵巴士飛真係好抵吖，特別係訂酒店，好多優惠！分享俾大家三個優惠碼：\n1.酒店巴士高鐵優惠碼： 2026GGG\n2.機票優惠碼：FLYGGG\n3.美食玩樂優惠碼：50OFFGGG\n買巴士飛勁抵，去深圳用第一個優惠碼低至5蚊！親測有效！",
+      "post_url": "https://www.threads.com/@tinahappy8899/post/DhYXLeyH29o",
+      "posted_at": "2026-12-25T17:55:01.000Z",
+      "price_text": "低至5蚊",
+      "source_key": "threads-search",
+      "source_name": "Threads @tinahappy8899",
+      "store": "hopegoo"
+    },
     {
       "category": "網購",
       "detail": "免運費；先輸入 IAL6673，再輸入 YR26END，年尾75折去到12月29號",
       "ends_at": "2026-12-29",
       "id": 5683,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "California Gold Nutrition 葡萄糖胺＋軟骨素＋MSM（兩樽）",
       "post_text": "攀石爬到膝頭哥投訴，買咗兩樽葡萄糖胺俾自己😂\n\nCalifornia Gold Nutrition 葡萄糖胺＋軟骨素＋MSM，兩樽原價 HK$284.38，年尾 75 折 HK$213.28，平咗 HK$71，仲免運費。\n\n✅ 先輸入 IAL6673（我嘅碼，支持我每日實測🙏）\n✅ 再輸入 YR26END，年尾 75 折去到 12 月 29 號\n\n你哋關節有冇投訴過？\niHerb 香港優惠",
       "post_url": "https://www.threads.com/@hk.deals.share/post/DhYQkgeDJFP",
@@ -9063,43 +9095,11 @@
       "source_key": "threads-search",
       "source_name": "Threads @casmr.hkyo",
       "store": "別樹一格"
-    },
-    {
-      "category": "食肆",
-      "detail": "牛頭角偉業街93號20樓，星期一至日11:30至23:00供應",
-      "ends_at": null,
-      "id": 4407,
-      "is_ad": true,
-      "is_new": false,
-      "item": "點心、海鮮店慶優惠",
-      "post_text": "唔係講笑！飲茶食飯平到你笑！牛頭角居然低至8.9蚊起實現海鮮自由！你千祈唔好錯過！平到你到你唔信！原味小聚做緊店慶超級優惠，點心白菜價、海鮮點心價，抵過食兩餸飯！你唔係會錯過呀？\n\n星期一至日11:30至23:00供應\n\n牛頭角偉業街93號20樓\n訂座WhatsApp電話：53926277\n\n#同城推薦 ＃原味小聚 ＃海鮮 香港美食 蒸汽火鍋 龍蝦 鮑魚生蠔打卡香港打卡 香港好去處 香港旅遊攻",
-      "post_url": null,
-      "posted_at": "2026-12-11T18:52:00.000Z",
-      "price_text": "低至8.9蚊起",
-      "source_key": "threads-search",
-      "source_name": "Threads @original.gathering_hk",
-      "store": "原味小聚"
-    },
-    {
-      "category": "零售",
-      "detail": "MegaBox樓下新開寵物Outlet",
-      "ends_at": null,
-      "id": 4408,
-      "is_ad": false,
-      "is_new": false,
-      "item": "Superpets寵物飾品",
-      "post_text": "哇 大癲！#Kanine Outlet\nMegaBox樓下新開左間寵物Outlet \n寵物用品勁抵 好多半價\n大牌都有 Tommy Hilfiger、Florence by Mills、BOSS \nSuperpets寵物飾品低至 HK$100\n去開九龍灣一定要睇下買聖誕禮物",
-      "post_url": null,
-      "posted_at": "2026-12-11T18:01:58.000Z",
-      "price_text": "低至HK$100，寵物用品好多半價",
-      "source_key": "threads-search",
-      "source_name": "Threads @oppa_fong520",
-      "store": "Kanine Outlet"
     }
   ],
-  "lastUpdatedAt": "2026-12-25T17:05:17.773Z",
+  "lastUpdatedAt": "2026-12-25T19:03:55.761Z",
   "sourceTotal": 15,
-  "syncedAt": "2026-12-26T02:59:21+08:00",
-  "todayNew": 1,
+  "syncedAt": "2026-12-26T05:00:00+08:00",
+  "todayNew": 2,
   "totalLive": 568
 }
