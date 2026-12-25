@@ -1,18 +1,98 @@
 {
-  "totalLive": 569,
+  "totalLive": 568,
   "categoryCounts": {
-    "其他": 140,
+    "其他": 139,
     "網購": 36,
-    "超市": 121,
+    "超市": 120,
     "零售": 184,
-    "食肆": 88
+    "食肆": 89
   },
   "bestDiscountPct": 90,
-  "todayNew": 0,
+  "todayNew": 5,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-25T13:04:29.668Z",
-  "syncedAt": "2026-12-25T22:59:23+08:00",
+  "lastUpdatedAt": "2026-12-25T15:06:33.873Z",
+  "syncedAt": "2026-12-26T00:59:57+08:00",
   "deals": [
+    {
+      "category": "超市",
+      "detail": "帖主稱超抵，好重blueberry和cheese味",
+      "ends_at": null,
+      "id": 5677,
+      "is_ad": false,
+      "is_new": true,
+      "item": "Blueberry cheese cake",
+      "post_text": "759Blueberry  cheese cake$58超抵！好重blueberry和cheese味😋🤪👍👏",
+      "post_url": "https://www.threads.com/@waishancatherine/post/DhYDahWmKje",
+      "posted_at": "2026-12-25T15:02:19.000Z",
+      "price_text": "$58",
+      "source_key": "threads-search",
+      "source_name": "Threads @waishancatherine",
+      "store": "759"
+    },
+    {
+      "category": "食肆",
+      "detail": "12月29日12PM快閃開搶，用餐期2026/12/30–2027/1/31，屯門",
+      "ends_at": null,
+      "id": 5678,
+      "is_ad": false,
+      "is_new": true,
+      "item": "自助晚餐買一送一，第3位小童$88",
+      "post_text": "🔥 12月29日 12PM 快閃開搶\n黃金海岸酒店聆渢咖啡廳自助晚餐買一送一，第 3 位小童只係 $88！🦞\n2 大 1 小 HK$1,034（原價 HK$2,271）\n\n餐廳仲有兒童專屬甜品小天地 🍭\n用餐期：2026/12/30–2027/1/31\n\n親子餐廳 #香港美食 #小朋友食乜好 #屯門 #黃金海岸酒店",
+      "post_url": "https://www.threads.com/@familykidcat/post/DhYCA62ju-4",
+      "posted_at": "2026-12-25T14:50:14.000Z",
+      "price_text": "2大1小 HK$1,034（原價 HK$2,271）",
+      "source_key": "threads-search",
+      "source_name": "Threads @familykidcat",
+      "store": "黃金海岸酒店聆渢咖啡廳"
+    },
+    {
+      "category": "其他",
+      "detail": "入香港支付寶search Amap再入優惠碼go666",
+      "ends_at": null,
+      "id": 5679,
+      "is_ad": false,
+      "is_new": true,
+      "item": "call車優惠碼 go666",
+      "post_text": "今日call車格咗uber同Alipay,\nAlipay用埋優惠碼\n勁抵!勁平！！比uber平$120\n最終由尖沙咀返到葵涌屋企只係$29\n\n記得call車輸入\n優惠碼： go666\n\n即刻減$80 ，1折call車\n\n咁抵快啲share埋比親朋好友🤩\n\n1. 入香港支付寶\n2. search “Amap”\n3. ￼按入去再入優惠碼: go666",
+      "post_url": "https://www.threads.com/@yoshikon/post/DhYALKjGX-X",
+      "posted_at": "2026-12-25T14:34:00.000Z",
+      "price_text": "即刻減$80，1折call車（尖沙咀返葵涌實付$29）",
+      "source_key": "threads-search",
+      "source_name": "Threads @yoshikon",
+      "store": "Amap（香港支付寶）"
+    },
+    {
+      "category": "食肆",
+      "detail": "屯門，一到傍晚就有",
+      "ends_at": null,
+      "id": 5676,
+      "is_ad": false,
+      "is_new": true,
+      "item": "特價pack好小菜（圖中京都豬扒，菜心打底）",
+      "post_text": "🔥【屯門•季季紅】👈💢👀》一到傍晚就有特價pack好小菜廿蚊一份，白飯五蚊，Lur飯應!!✌️✌️✌️(圖中係京都豬扒夠哂大份，仲有菜心打底😅",
+      "post_url": "https://facebook.com/groups/ricewith2sides/permalink/4683980081850141/",
+      "posted_at": "2026-12-25T14:06:43.000Z",
+      "price_text": "廿蚊一份，白飯五蚊",
+      "source_key": "2808948529353315",
+      "source_name": "香港兩餸飯關注組",
+      "store": "季季紅"
+    },
+    {
+      "category": "零售",
+      "detail": "旺角兆萬中心地B213-215，2pm-10pm",
+      "ends_at": null,
+      "id": 5680,
+      "is_ad": true,
+      "is_new": true,
+      "item": "Miss Dior Eau de Toilette 5ml",
+      "post_text": "瞓前整理收藏清單，發現漏咗支HK$88經典款，你會唔會補返？💤\n\nMiss Dior Eau de Toilette 5ml HK$88\n\n玫瑰、牡丹加鳶尾同麝香，溫柔浪漫，點襯都唔出錯。5ml超抵，門市就關，拆禮物日照常2pm-10pm，明日嚟揀都得。\n\n你份清單仲差邊個支？先收藏，明日嚟揀！\n\n旺角兆萬中心地B213-215 格子本色199 2pm-10pm WhatsApp查詢\n收藏清單 #聖誕救場 #迷你香水 #旺角好去處 #送禮推介",
+      "post_url": "https://www.threads.com/@go1988beauty/post/DhX7_DGjmgl",
+      "posted_at": "2026-12-25T13:57:28.000Z",
+      "price_text": "HK$88",
+      "source_key": "threads-search",
+      "source_name": "Threads @go1988beauty",
+      "store": "格子本色199"
+    },
     {
       "category": "網購",
       "detail": "牙膏裝中小樣，唔係貨裝包裝；滿HK$500免運費（指定送貨方式）",
@@ -1212,22 +1292,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @couponqueen0915",
       "store": "麥當勞"
-    },
-    {
-      "category": "其他",
-      "detail": "八折只適用2026年12月13-25日場次Price B/C",
-      "ends_at": "2026-12-25",
-      "id": 5534,
-      "is_ad": true,
-      "is_new": false,
-      "item": "演出門票",
-      "post_text": "我哋已經順利完成11場演出❤️‍🔥❤️‍🔥😈\n演出倒數中 今個星期 最後五場啦\n\n12月24、25日 3pm設有演後談\n陪大家歡度聖誕🎄（仲有機會收到聖誕禮物喔）\n\n12月26日 3pm\n12月26日 8pm 終極尾場\n\n一個場景 四個演員 四幕戲\n\n今晚8pm 第12場 陣間見✨❤️‍🔥❤️‍🔥\n\nGood Show!\n\nphotographer Benny Luey\n——————————————————\n《見面即地獄》演出進行中🔥🔥🔥\n12月11-26日 共16場\n🗓12月11-12, 15-19, 23, 26日 8pm \n🗓12月12-13, 19-20, 3pm\n📍 香港演藝學院 賽馬會演藝劇院 \n🎟 $388起 Cityline買飛 Link in Bio \n\n❇️12月24、25日 3pm 設有演後談環節\n❇️*全日制學生及60 歲或以上長者、殘疾人士可享八折優惠\n*只適用於2026年12月13-25日場次Price B/C\n\n📝編劇：龍文康 \n🧠導演：李國偉 \n🧩監製：陳詠燊、張珮華 \n⭐️主演：陳湛文、Dee@ERROR、李佳芯、劉漪琳 \n\n兇案發生 邀你共證🩸",
-      "post_url": "https://www.threads.com/@sunnyhahaha_chan/post/DhScwyvmdIi",
-      "posted_at": "2026-12-23T10:48:22.000Z",
-      "price_text": "$388起；全日制學生及60歲或以上長者、殘疾人士八折",
-      "source_key": "threads-search",
-      "source_name": "Threads @sunnyhahaha_chan",
-      "store": "《見面即地獄》（香港演藝學院賽馬會演藝劇院）"
     },
     {
       "category": "其他",
@@ -3711,22 +3775,6 @@
     },
     {
       "category": "其他",
-      "detail": "荔枝角；逢星期六、日及公眾假期，每次需訂2張；優惠預訂到12月25日",
-      "ends_at": "2026-12-25",
-      "id": 5130,
-      "is_ad": false,
-      "is_new": false,
-      "item": "「動物奇遇記」75分鐘親子體驗",
-      "post_text": "🐢 小朋友摸龍貓、餵蜥蜴、摸烏龜！\n荔枝角 My Mini Zoo「動物奇遇記」75 分鐘親子體驗，有動物小劇場 + 互動探索時間\n\n💰 買一送一，2 張 HK$428，平均 HK$214 / 張（原價 HK$428 / 張）\n📅 逢星期六、日及公眾假期，每次需訂 2 張\n\n🔥 12 月 19 日（六）10:00 快閃開搶，優惠預訂到 12 月 25 日\n\n親子好去處 #香港親子 #放假去邊 #荔枝角 #MyMiniZoo",
-      "post_url": "https://www.threads.com/@jetsohubhk/post/DhIYrAtjkjk",
-      "posted_at": "2026-12-19T13:00:24.000Z",
-      "price_text": "買一送一，2張HK$428，平均HK$214/張（原價HK$428/張）",
-      "source_key": "threads-search",
-      "source_name": "Threads @jetsohubhk",
-      "store": "My Mini Zoo"
-    },
-    {
-      "category": "其他",
       "detail": "經Alipay HK打開「高德打車」輸入優惠碼C168領取",
       "ends_at": null,
       "id": 5134,
@@ -3820,22 +3868,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @jetsomarkethk",
       "store": "Chevignon"
-    },
-    {
-      "category": "超市",
-      "detail": "太古店價格或有差別",
-      "ends_at": "2026-12-25",
-      "id": 5110,
-      "is_ad": false,
-      "is_new": false,
-      "item": "晉州無抗生素雞蛋",
-      "post_text": "🎄✨【聖誕特別優惠｜韓國直送新鮮雞蛋只限 7 天！】🥚🇰🇷\n\n聖誕大餐準備好未？煎蛋、整玉子燒、焗甜品定整卡邦尼意粉，屋企雪櫃點可以冇優質雞蛋！韓印紅為你帶嚟晉州無抗生素雞蛋（진주계란）聖誕大優惠，趁住假期入定貨最抵～ 🎁\n「韓國直送、無抗生素・安心食用、HACCP 認證」\n\n🔥 限時優惠詳情\n優惠期：2026年12月19日 – 2026年12月25日（只限 7 天！）\n優惠價：$17 / 1件（原價：$27 / 1盒）\n*太古店價格或有差別，如有疑問請向店員查詢。\n\n快啲約埋屋企人一齊去掃貨，過一個暖笠笠又滋味嘅聖誕啦～🎅💛\n#韓印紅 #HANYINHONG #聖誕特別優惠 #韓國新鮮雞蛋 #晉州無抗生素雞蛋 #韓國直送 #聖誕大餐 #限時優惠 #香港超市 #好物推介",
-      "post_url": "https://www.threads.com/@hanyinhonghk/post/DhHge1EAdU6",
-      "posted_at": "2026-12-19T04:49:13.000Z",
-      "price_text": "優惠價$17/1件（原價$27/1盒）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hanyinhonghk",
-      "store": "韓印紅"
     },
     {
       "category": "其他",
@@ -4012,22 +4044,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @sajeh_enjoylife2",
       "store": "一田／UNY Apita／Fresh超市／AEON"
-    },
-    {
-      "category": "食肆",
-      "detail": "即日起至12月25日",
-      "ends_at": "2026-12-25",
-      "id": 5059,
-      "is_ad": true,
-      "is_new": false,
-      "item": "2安士保溫杯聖誕套裝禮盒（買任何手調飲品標準裝或以上加購）",
-      "post_text": "即日起至12月25日，購買任何手調飲品(標準裝或以上)，可享以優惠價$158加購2安士保溫杯聖誕套裝禮盒一盒🥳",
-      "post_url": "https://www.threads.com/@pacificcoffee/post/DhF-PF_kfOS",
-      "posted_at": "2026-12-18T14:30:44.000Z",
-      "price_text": "優惠價$158加購",
-      "source_key": "threads-search",
-      "source_name": "Threads @pacificcoffee",
-      "store": "Pacific Coffee"
     },
     {
       "category": "其他",
@@ -4732,22 +4748,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @qshopqshopp_",
       "store": "Q's Shop"
-    },
-    {
-      "category": "零售",
-      "detail": "聖誕北上快閃賞，名額按完成付款先後由減HK$1,000起順派，名額派完或到期即止",
-      "ends_at": "2026-12-25",
-      "id": 4974,
-      "is_ad": false,
-      "is_new": false,
-      "item": "v.NEXT／v.NEXT-mini（中充＋快充套裝送中澳2日eSIM）",
-      "post_text": "⏰ 12 月 25 日 23:59 準時結束・回復原價！\nEV-BOY 聖誕北上快閃賞進入最後一週 🎄\nv.NEXT 低至 HK$3,280（原價 HK$4,280）；v.NEXT-mini 低至 HK$3,980（原價 HK$4,980），中充＋快充套裝照送中澳 2 日 eSIM（每日 2GB）！\n優惠名額按完成付款先後由減 HK$1,000 起順派，名額派完或到期即止。\n\n活動頁：buy.ev-boy.com/Campaigns/GbtType2Adapter/Xmas\n*實際可用折扣以活動頁即時顯示為準；每個專屬優惠碼只能用於一次購買，不設 XPay 分期。\n\n#EVBOY #港車北上 #vNEXTmini #vNEXT #電動車",
-      "post_url": "https://www.threads.com/@afewwordsfromleo/post/DhEEZ87gQVI",
-      "posted_at": "2026-12-17T20:46:10.000Z",
-      "price_text": "v.NEXT低至HK$3,280（原價HK$4,280）；v.NEXT-mini低至HK$3,980（原價HK$4,980）",
-      "source_key": "threads-search",
-      "source_name": "Threads @afewwordsfromleo",
-      "store": "EV-BOY"
     },
     {
       "category": "食肆",
@@ -9100,22 +9100,6 @@
       "source_key": "369987237960476",
       "source_name": "超市關注組",
       "store": "家興"
-    },
-    {
-      "category": "超市",
-      "detail": "下年四月到期",
-      "ends_at": null,
-      "id": 4389,
-      "is_ad": false,
-      "is_new": false,
-      "item": "出前一丁杯麵（紅燒牛肉味）",
-      "post_text": "平時冇特別留意...完全唔知出前一丁杯麵有紅燒牛肉味🙈 $5唔算超級平，但畢竟Made in Hong Kong同埋下年四月先到期，都算幾低👍🏻 #友誠",
-      "post_url": "https://facebook.com/groups/supermarketoffer/permalink/1704143534498824/",
-      "posted_at": "2026-12-11T13:35:08.000Z",
-      "price_text": "$5",
-      "source_key": "supermarketoffer",
-      "source_name": "超市優惠關注組",
-      "store": "友誠"
     }
   ]
 }
