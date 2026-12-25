@@ -10,16 +10,32 @@
   "bestDiscountPct": 90,
   "todayNew": 1,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-24T21:07:48.659Z",
-  "syncedAt": "2026-12-25T07:01:39+08:00",
+  "lastUpdatedAt": "2026-12-24T23:07:32.243Z",
+  "syncedAt": "2026-12-25T08:59:28+08:00",
   "deals": [
+    {
+      "category": "食肆",
+      "detail": "12月28日15:00開搶，預訂到1月3日23:59；適用1月2至31日（逢一除外，晚餐1月17日亦除外）；要訂兩位，唔改得唔退得",
+      "ends_at": "2027-01-03",
+      "id": 5644,
+      "is_ad": false,
+      "is_new": true,
+      "item": "自助餐第二位 $1",
+      "post_text": "🦀 北角海逸君綽自助餐，第二位 $1！\n🔥 12月28日 15:00 開搶，預訂到1月3日 23:59\n\n💰 午餐2位 $563起，人均 $281.5（原價 $1,096起）\n💰 晚餐2位 $935起，人均 $467.5（原價 $1,756起）\n週五至日價錢較高\n\n🦞 午餐有蟹腳、麵包蟹、鮑魚；晚餐任食波龍、和牛威靈頓，生啤汽水任飲\n📅 適用1月2至31日（逢一除外，晚餐1月17日亦除外）\n📍 北角油街23號酒店3樓 Harbour Grand Café\n⚠️ 要訂兩位，訂咗唔改得、唔退得\n\n新年約返班舊同學敘舊、或者同另一半過紀念日，都啱晒 🎉\n\n自助餐優惠 #北角 #週年紀念 #新年聚餐",
+      "post_url": "https://www.threads.com/@mooncake.hk/post/DhWVZ7CDEcV",
+      "posted_at": "2026-12-24T23:01:11.000Z",
+      "price_text": "午餐2位 $563起（原價 $1,096起）；晚餐2位 $935起（原價 $1,756起）",
+      "source_key": "threads-search",
+      "source_name": "Threads @mooncake.hk",
+      "store": "北角海逸君綽 Harbour Grand Café"
+    },
     {
       "category": "食肆",
       "detail": "葵芳新都會新店，要 join 會員",
       "ends_at": "2026-12-27",
       "id": 5641,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "會員增值送同額（增$500變$1000買飲品）",
       "post_text": "葵芳新都會最近開左間silk ，之前飲過都ok，今日去買，佢話join 會員，增值幾多就送幾多，去到27號🧋🧋\n\n增左$500變左有$1000買廢水，希望佢唔好咁快汁，比我用晒d錢🤣",
       "post_url": "https://www.threads.com/@if.we.align/post/DhV5ZgHkrBJ",
@@ -9292,22 +9308,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @christineleechris1",
       "store": "高德地圖"
-    },
-    {
-      "category": "食肆",
-      "detail": "東涌諾富特東薈城；價錢已包10%服務費；無限暢飲啤酒同包裝飲品",
-      "ends_at": null,
-      "id": 4316,
-      "is_ad": false,
-      "is_new": false,
-      "item": "週末自助晚餐",
-      "post_text": "週末想同屋企人好好食一餐，又唔想諗太多？🍽️\n東涌諾富特東薈城 Essence 嘅週末自助晚餐，買一位成人送一位成人，再加一位成人或 3-11 歲小童，三位 $943（原價 $2101），仲有無限暢飲啤酒同包裝飲品 🍺\n菜式有玫瑰露熟醉蝦、沙薑花膠手撕雞、當歸炆羊肉呢類秋冬粵菜，另有滬上風格半自助環節 🥢\n已開賣，想去快手啲 🔥 價錢已包 10% 服務費，詳情以官方頁為準。\n香港自助餐 #自助餐優惠 #抵食 #東涌 #諾富特東薈城",
-      "post_url": "https://www.threads.com/@hkweekendgo/post/DgySLy7DB89",
-      "posted_at": "2026-12-10T23:00:24.000Z",
-      "price_text": "買一位成人送一位成人，三位$943（原價$2101）",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkweekendgo",
-      "store": "諾富特東薈城 Essence"
     }
   ]
 }
