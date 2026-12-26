@@ -1,17 +1,17 @@
 {
-  "totalLive": 547,
+  "totalLive": 538,
   "categoryCounts": {
     "其他": 138,
-    "網購": 38,
+    "網購": 35,
     "超市": 117,
-    "零售": 165,
-    "食肆": 89
+    "零售": 162,
+    "食肆": 86
   },
   "bestDiscountPct": 90,
-  "todayNew": 4,
+  "todayNew": 0,
   "sourceTotal": 15,
-  "lastUpdatedAt": "2026-12-26T13:06:45.385Z",
-  "syncedAt": "2026-12-26T23:01:49+08:00",
+  "lastUpdatedAt": "2026-12-26T15:04:25.090Z",
+  "syncedAt": "2026-12-27T01:01:04+08:00",
   "deals": [
     {
       "category": "零售",
@@ -19,7 +19,7 @@
       "ends_at": null,
       "id": 5727,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "法國 RAFFINE PARIS 聖誕深層保濕套裝（套裝 E）",
       "post_text": "🌟 【期間限定】法國 RAFFINE PARIS 聖誕深層保濕套裝（套裝 E）\n奢寵水潤亮澤禮遇，為秋冬乾燥肌注入源源膠原水分，長效鎖水修護！\n聖誕限定價：$1,980（原價 $2,730｜產品總值 $3,036）\n【套裝內容】\n彈力保濕精華 30ml\n活細胞保濕面霜 50ml\n水能量膠原肌底液 150ml\n類肉毒桿菌-防曬隔離緊緻日霜 50ml\n【免費獲贈總值 $306 驚喜禮遇】\n珍稀鉑金白松露注氧面膜 1pc\nQ10水樣煥發面膜 1pc\nNMN細胞修復膜 1pc\n\n*贈品數量有限，送完即止。視乎實際貨存情況，本公司或會以其他同等價值之贈品代替，恕不另行通知。\n✅ 香港行貨 正貨保證｜購物滿 $500 享香港及澳門免運費\n🌐 網店選購：beautyplanet. hk\n📲 WhatsApp 查詢／留貨：6941-9831\n📍 旺角門市：九龍旺角彌敦道700號 T.O.P 3樓311b舖（港鐵旺角站B出口）\n\n#raffine聖誕套裝, #raffine精華，#raffineset ,#類肉毒桿菌 #raffine旺角",
       "post_url": "https://www.threads.com/@beautyplanethk/post/DhaaTMJCfPV",
@@ -35,7 +35,7 @@
       "ends_at": "2026-12-31",
       "id": 5728,
       "is_ad": true,
-      "is_new": true,
+      "is_new": false,
       "item": "Yashica T AF-D 菲林相機",
       "post_text": "這些相片的共通點？🤔\n\n一卷菲林，一部放得進口袋的相機。\n\nYashica T AF-D\nCarl Zeiss Tessar T* 35mm F3.5 鏡頭\n內置閃光燈，使用 AA 電池\n\n原價 $2,280 → 聖誕價 $1,980\n\n📅 聖誕大減價 12 月 16 日至 31 日｜售完即止\n網店及門市有售\n\n—\n🌐 bit.ly/Imageplayground\n📍 中環｜域多利皇后街11號2樓\n📍 旺角｜西洋菜南街58號3樓\n📍 銅鑼灣｜啓超道14號2樓\n\n#Yashica",
       "post_url": "https://www.threads.com/@imageplayground/post/DhaW3qEjoN1",
@@ -51,7 +51,7 @@
       "ends_at": null,
       "id": 5729,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "薯片優惠：百佳樂事/多樂脆/Cheetos/Ruffles、OK三文治配卡樂B熱浪、惠康卡樂B 105g及樂事170g",
       "post_text": "成個月無食薯片已經好叻💪 食完再減都未遲，唔好咁辛苦自己😭\n\n最近薯片優惠：\n百佳樂事/多樂脆/Cheetos/Ruffles滿$60送美版原味薯片\nOK便利店三文治配卡樂B熱浪$22，至12月30日\n惠康卡樂B 105g 2件$37、樂事170g 2件$40",
       "post_url": "https://www.threads.com/@anyappshk/post/DhaOzfun7Q0",
@@ -67,7 +67,7 @@
       "ends_at": "2027-01-03",
       "id": 5730,
       "is_ad": false,
-      "is_new": true,
+      "is_new": false,
       "item": "聖誕派對套餐（預訂）",
       "post_text": "Pizzahut：【預訂聖誕派對套餐 即享8折】至3/1/2027｜著數 - GroupBuya\nhttps://www.groupbuya.com/jetso/559044",
       "post_url": "https://www.threads.com/@groupbuya_com/post/DhaIriYG7l5",
@@ -270,22 +270,6 @@
       "store": "Donki"
     },
     {
-      "category": "食肆",
-      "detail": "今日截止（12月26日完結）",
-      "ends_at": "2026-12-26",
-      "id": 5695,
-      "is_ad": false,
-      "is_new": false,
-      "item": "12月31日除夕夜早鳥預訂特別晚餐選單",
-      "post_text": "⏰ 今日截止｜8個著數\n12月26日（星期六）以下優惠今日完結：\n\n1. HKTVMall｜Klook 12.12限時優惠，包括酒店低至一折\n2. coffeelin｜12月31日除夕夜早鳥預訂特別晚餐選單可享8折優惠\n3. 聖安娜餅屋｜會員憑電子券購買零售價$208或以上蛋糕\n4. 東港城｜Hobbyland東港城新店開幕\n5. CSL｜csl客戶以每月港幣$48優惠價訂購Now TV\n6. apm｜開幕優惠包括指定產品買三送一\n7. c!ty'super｜聖誕美饌套餐：海鮮或牛扒套餐$398\n8. 北角匯｜消費滿HK$300即換泡泡玩具棒\n\n最後機會，收藏低、發俾朋友 ➡️\nBrandON 每日幫你睇住截止日期。",
-      "post_url": "https://www.threads.com/@brandonjetso/post/DhZIBC7Gih5",
-      "posted_at": "2026-12-26T01:01:53.000Z",
-      "price_text": "8折",
-      "source_key": "threads-search",
-      "source_name": "Threads @brandonjetso",
-      "store": "coffeelin"
-    },
-    {
       "category": "零售",
       "detail": "現貨唔改尺寸顏色款式；買4張滿$5,800免運費，安裝另計",
       "ends_at": "2027-01-15",
@@ -332,22 +316,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @fati_queen_oran",
       "store": "高德打車"
-    },
-    {
-      "category": "食肆",
-      "detail": "香港首店，觀塘apm UC-37號舖；開幕優惠今日26號最後一日",
-      "ends_at": "2026-12-26",
-      "id": 5692,
-      "is_ad": false,
-      "is_new": false,
-      "item": "招牌海苔肉鬆小貝買3送1、法式可頌撻買3送1、鮮奶米蛋糕買4送2",
-      "post_text": "ใต้คอมเมนต์อันยาว\n鮑師傅香港首店23號開幕，喺觀塘apm UC-37號舖。招牌海苔肉鬆小貝買3送1，法式可頌撻買3送1，鮮奶米蛋糕買4送2，開幕優惠今日26號最後一日。以前要返深圳先買到，而家喺香港都食到",
-      "post_url": "https://www.threads.com/@li_jennie/post/DhY6SG1iNIc",
-      "posted_at": "2026-12-25T23:01:45.000Z",
-      "price_text": "買3送1／買4送2（開幕優惠）",
-      "source_key": "threads-search",
-      "source_name": "Threads @li_jennie",
-      "store": "鮑師傅"
     },
     {
       "category": "其他",
@@ -2478,22 +2446,6 @@
       "store": "御藥堂"
     },
     {
-      "category": "零售",
-      "detail": "Boxing Week額外優惠至12月26日，包順豐店到店自取，本週截單預計1月初到港",
-      "ends_at": "2026-12-26",
-      "id": 5409,
-      "is_ad": true,
-      "is_new": false,
-      "item": "Mercer Crossbody（粉紅/啡）；Jet Set Large（黑/啡）",
-      "post_text": "Boxing Week｜Michael Kors代購 香港 👜 加拿大 Outlet 開賣（額外優惠至12月26日） Mercer Crossbody 粉紅/啡 到手 HK$980（香港 HK$1,173，平約16%）；Jet Set Large 黑/啡 到手 HK$1,130（香港同類約 HK$2,289，平約51%） 包順豐店到店自取。細袋定大袋？留言『價錢』即刻 DM 報價｜DM『落單』即刻報價 想聖誕送禮嘅朋友留意：本週截單貨品預計 1 月初到港 🙏 香港代購 #加拿大代購 #MichaelKors",
-      "post_url": "https://www.threads.com/@43.7n.hk/post/DhO0sfIu4SE",
-      "posted_at": "2026-12-22T01:01:03.000Z",
-      "price_text": "Mercer Crossbody到手HK$980（香港HK$1,173，平約16%）；Jet Set Large到手HK$1,130（香港同類約HK$2,289，平約51%）",
-      "source_key": "threads-search",
-      "source_name": "Threads @43.7n.hk",
-      "store": "Michael Kors（加拿大Outlet代購）"
-    },
-    {
       "category": "其他",
       "detail": "Epic 神秘遊戲第6彈，支援繁中",
       "ends_at": null,
@@ -2908,22 +2860,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @netty_csl.hkt.1010",
       "store": "網上行"
-    },
-    {
-      "category": "食肆",
-      "detail": "同帖另提MoMo Café 12月25–26日聖誕自助餐午餐HK$310.4、晚餐HK$502.4包加一",
-      "ends_at": "2026-12-26",
-      "id": 5345,
-      "is_ad": false,
-      "is_new": false,
-      "item": "12月26日晚餐自助餐",
-      "post_text": "🎄 聖誕自助餐自助餐仲有位？\nMoMo Café 12月25–26日\n午餐 HK$310.4\n晚餐 HK$502.4 \n包加一\n\n北角海逸 12月26日晚餐買二送二\n人均 HK$462 連暢飲。\n你揀邊間？",
-      "post_url": "https://www.threads.com/@hkbuffethunter/post/DhM3btfD7dS",
-      "posted_at": "2026-12-21T06:46:00.000Z",
-      "price_text": "買二送二，人均HK$462連暢飲",
-      "source_key": "threads-search",
-      "source_name": "Threads @hkbuffethunter",
-      "store": "北角海逸"
     },
     {
       "category": "食肆",
@@ -4044,22 +3980,6 @@
       "source_key": "369987237960476",
       "source_name": "超市關注組",
       "store": "Donki"
-    },
-    {
-      "category": "網購",
-      "detail": "截單香港12月26日中午；圖中價錢為美金，未包括其他費用",
-      "ends_at": "2026-12-26",
-      "id": 5163,
-      "is_ad": true,
-      "is_new": false,
-      "item": "成人款衛衣、外套等代購，近乎全場半價、部分款6折",
-      "post_text": "脆友, Tommy Hilfiger成人款US$33.80起, 你地冬天會先揀衛衣定外套?\n\n怕凍又想一件過出門口嘅女生, 我推Plaid Varsity衛衣, 刷毛底軟熟保暖, 落肩款襯牛仔褲已經好睇; 要返工或者去旅行, 輕身夾棉有帽外套暖得嚟唔會著到成隻糭咁, 腰位索繩仲修線條; 男裝flag stripe polo就啱想斯文唔老土嘅男士, 透氣唔焗。\n\n老實講唔係全場6折, 近乎全場半價, 部分款先6折, 我揀咗抵買款做推介。大童flag sweater棉質舒服, 著住影相都好醒目。\n\n不同顏色折扣可以唔同, 截單香港12月26日中午, 睇啱截圖inbox我地幫你check。\n\n更多款式可參考官網\n\n圖中價錢為美金, 未包括其他費用, 有興趣可以inbox我地查詢。\n\nTommyHilfiger代購 #美國代購 #TommyHilfiger #冬裝推介 #女裝外套 #男裝Polo #大童穿搭",
-      "post_url": "https://www.threads.com/@useasysearch/post/DhIpuwvDmef",
-      "posted_at": "2026-12-19T15:29:30.000Z",
-      "price_text": "US$33.80起",
-      "source_key": "threads-search",
-      "source_name": "Threads @useasysearch",
-      "store": "Tommy Hilfiger"
     },
     {
       "category": "超市",
@@ -6798,22 +6718,6 @@
       "store": "mssugaro.com.hk"
     },
     {
-      "category": "網購",
-      "detail": "買滿一件送限量手機繩1條，數量有限",
-      "ends_at": "2026-12-26",
-      "id": 4763,
-      "is_ad": true,
-      "is_new": false,
-      "item": "聖誕主題飾品（耳環、手鏈）買一送一",
-      "post_text": "🎁🎄 聖誕期間限定🎄🎁\n\n聖誕就到，無論係準備交換禮物、聖誕派對穿搭，定係想獎勵自己一份節日心意，呢批聖誕主題飾品都啱晒！影片入面嘅聖誕款耳環、手鏈同字母圈圈款式多多，戴上身即刻充滿節日氣氛 ✨\n\n🔥 限時優惠詳情（即日起至 2026 年 12 月 26 日）\n1️⃣ 買一送一 優惠，每件低至 HK$88\n2️⃣ 買滿一件即送 限量手機繩 1 條（數量有限，送完即止）\n3️量下載 eshopLife App 享更多專屬福利\n\n👉 立即瀏覽網站https://shop.rsgt.com.hk/collections/new\n下載 App 選購，把握 12 月 26 日前嘅聖誕限時優惠！\n\n#eshopLife #香港獨立站 #聖誕大減價 #聖誕禮物推介 #買一送一優惠 香港網購 配飾推介 聖誕派對 交換禮物推介 HKOnlineShop",
-      "post_url": null,
-      "posted_at": "2026-12-15T10:35:39.000Z",
-      "price_text": "每件低至HK$88",
-      "source_key": "threads-search",
-      "source_name": "Threads @rsgt_global2",
-      "store": "eshopLife"
-    },
-    {
       "category": "其他",
       "detail": "實測旺角去觀塘$8",
       "ends_at": null,
@@ -7020,22 +6924,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @chaayagrouphk",
       "store": "惠康"
-    },
-    {
-      "category": "網購",
-      "detail": "網店/App選購；手機繩數量有限",
-      "ends_at": "2026-12-26",
-      "id": 4742,
-      "is_ad": true,
-      "is_new": false,
-      "item": "聖誕主題飾品（耳環、手鏈、字母圈圈款）",
-      "post_text": "🎁🎄 聖誕期間限定🎄🎁\n\n聖誕就到，無論係準備交換禮物、聖誕派對穿搭，定係想獎勵自己一份節日心意，呢批聖誕主題飾品都啱晒！影片入面嘅聖誕款耳環、手鏈同字母圈圈款式多多，戴上身即刻充滿節日氣氛 ✨\n\n🔥 限時優惠詳情（即日起至 2026 年 12 月 26 日）\n1️⃣ 買一送一 優惠，每件低至 HK$88\n2️⃣ 買滿一件即送 限量手機繩 1 條（數量有限，送完即止）\n3️⃣ 下載 eshopLife App 享更多專屬福利\n\n👉 立即瀏覽網站https://shop.rsgt.com.hk/collections/new\n下載 App 選購，把握 12 月 26 日前嘅聖誕限時優惠！\n如果揀緊邊款啱送禮，留言話我知，幫你揀埋一份～💬❤️\n\n#eshopLife #香港獨立站 #聖誕大減價 #聖誕禮物推介 #買一送一優惠 #香港網購 #配飾推介 #聖誕派對 #交換禮物推介 #HKOnlineShop",
-      "post_url": null,
-      "posted_at": "2026-12-15T06:46:11.000Z",
-      "price_text": "買一送一，每件低至 HK$88，買滿一件送限量手機繩1條",
-      "source_key": "threads-search",
-      "source_name": "Threads @rsgt_global2",
-      "store": "RSGT（eshopLife）"
     },
     {
       "category": "食肆",
@@ -8732,38 +8620,6 @@
       "source_key": "threads-search",
       "source_name": "Threads @catherineluii",
       "store": "HKTVmall（星標官方旗艦店）"
-    },
-    {
-      "category": "零售",
-      "detail": "銅鑼灣皇室堡、沙田Home Square、荃灣廣場門市，數量有限，賣完即止",
-      "ends_at": "2026-12-28",
-      "id": 4494,
-      "is_ad": true,
-      "is_new": false,
-      "item": "Magniflex床褥、枕頭等精選產品",
-      "post_text": "【🎅🏻🎄Magniflex Christmas MEGA Sale｜全年至抵🔥】\n聖誕節又到，係時候為自己同家人送上一份最實際嘅禮物——真正舒適嘅睡眠。\n📣 $3,699起✨低至26折🔥\n100%意大利製造 Magniflex 年度大優惠，床褥、枕頭等精選產品全年至筍價！\n\n📍 即刻親臨 Magniflex 門市🙌🏻親身試瞓、揀返唔啱你嘅床褥\n⏰ 優惠期至 12月28日，數量有限，賣完即止！\n💬 唔好等到最後一刻，先落單好啲！\n\n📍 銅鑼灣皇室堡10樓1006–09號舖\n📍 沙田 Home Square 2樓211號舖\n📍 荃灣廣場5樓521號舖\n📱 WhatsApp：+852 6762 8525 \n📞 電話：2878 8738 \n🖥️ 網店：www.magniflex.com.hk\n\n#ACA美國脊醫協會認證 \n#香港床褥推薦 #magniflexhk #護脊床褥 #意大利製造",
-      "post_url": null,
-      "posted_at": "2026-12-12T15:01:09.000Z",
-      "price_text": "$3,699起，低至26折",
-      "source_key": "threads-search",
-      "source_name": "Threads @magniflexhk",
-      "store": "Magniflex"
-    },
-    {
-      "category": "零售",
-      "detail": "優惠期至12月28日，數量有限；銅鑼灣、沙田、荃灣門市",
-      "ends_at": "2026-12-28",
-      "id": 4536,
-      "is_ad": true,
-      "is_new": false,
-      "item": "床褥、枕頭等精選產品",
-      "post_text": "【🎅🏻🎄Magniflex Christmas MEGA Sale｜全年至抵🔥】\n聖誕節又到，係時候為自己同家人送上一份最實際嘅禮物——真正舒適嘅睡眠。\n📣 $3,699起✨低至26折🔥\n100%意大利製造 Magniflex 年度大優惠，床褥、枕頭等精選產品全年至筍價！\n\n📍 即刻親臨 Magniflex 門市🙌🏻親身試瞓、揀返啱你嘅床褥\n⏰ 優惠期至 12月28日，數量有限，賣完即止！\n💬 唔好等到最後一刻先後悔，快啲約埋家人朋友嚟試啦！\n\n📍 銅鑼灣皇室堡10樓1006–09號舖\n📍 沙田 Home Square 2樓211號舖\n📍 荃灣廣場5樓521號舖\n📱 WhatsApp：+852 6762 8525 \n📞 電話：2878 8738 \n🖥️ 網店：www.magniflex.com.hk \n\n#ACA美國脊醫協會認證 \n#全球首間榮獲ACA美國脊醫協會認證\n#magniflexhk #護脊床褥 #意大利製造",
-      "post_url": "https://www.threads.com/@magniflexhk/post/Dg2k8qpFKiz",
-      "posted_at": "2026-12-12T15:01:09.000Z",
-      "price_text": "$3,699起，低至26折",
-      "source_key": "threads-search",
-      "source_name": "Threads @magniflexhk",
-      "store": "Magniflex"
     }
   ]
 }
