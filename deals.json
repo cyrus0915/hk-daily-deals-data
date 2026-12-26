@@ -4,10 +4,26 @@
     "其他": 141,
     "網購": 37,
     "超市": 119,
-    "零售": 183,
-    "食肆": 88
+    "零售": 181,
+    "食肆": 89
   },
   "deals": [
+    {
+      "category": "食肆",
+      "detail": "香港首店，觀塘apm UC-37號舖；開幕優惠今日26號最後一日",
+      "ends_at": "2026-12-26",
+      "id": 5692,
+      "is_ad": false,
+      "is_new": true,
+      "item": "招牌海苔肉鬆小貝買3送1、法式可頌撻買3送1、鮮奶米蛋糕買4送2",
+      "post_text": "ใต้คอมเมนต์อันยาว\n鮑師傅香港首店23號開幕，喺觀塘apm UC-37號舖。招牌海苔肉鬆小貝買3送1，法式可頌撻買3送1，鮮奶米蛋糕買4送2，開幕優惠今日26號最後一日。以前要返深圳先買到，而家喺香港都食到",
+      "post_url": "https://www.threads.com/@li_jennie/post/DhY6SG1iNIc",
+      "posted_at": "2026-12-25T23:01:45.000Z",
+      "price_text": "買3送1／買4送2（開幕優惠）",
+      "source_key": "threads-search",
+      "source_name": "Threads @li_jennie",
+      "store": "鮑師傅"
+    },
     {
       "category": "其他",
       "detail": "帖主推薦碼：45IKCH；活動期至2026年12月31日23:59，受條款及細則約束",
@@ -9063,43 +9079,11 @@
       "source_key": "1011675959766407",
       "source_name": "減價優惠情報組 JetsoSuper",
       "store": "HKTVmall"
-    },
-    {
-      "category": "零售",
-      "detail": "荃灣南豐中心9樓932室門市現貨",
-      "ends_at": null,
-      "id": 4404,
-      "is_ad": true,
-      "is_new": false,
-      "item": "YSL bracelet復古黑銀",
-      "post_text": "YSL bracelet \n🖤復古黑銀🖤\n💧型得嚟仲有粒小水滴閃吓閃吓💧\n門市現貨💕\n清貨🔥$1880\n\n寫明門市現貨既都可以到門市選購🛍\n或網上下單更快捷📦\n\n購買連結🔗 https://qshop.boutir.com/i/V6zI9HgAA\n\n門市地址📍:荃灣南豐中心9樓932室 荃灣地鐵站A出口🅰️\n營業時間:1400-2000\n逢星期三休息\nRM 932 9/F Nan Fung Centre Tsuen Wan Hong Kong\n\n網站💌https://qshop.boutir.com/\n\n#qsyslacc #yslhk代購\n#ysl手鏈",
-      "post_url": null,
-      "posted_at": "2026-12-11T22:53:44.000Z",
-      "price_text": "清貨$1880",
-      "source_key": "threads-search",
-      "source_name": "Threads @qshopqshopp_",
-      "store": "Qshop"
-    },
-    {
-      "category": "零售",
-      "detail": "葵廣2樓C72舖E36，最後清貨最後4日租",
-      "ends_at": null,
-      "id": 4405,
-      "is_ad": true,
-      "is_new": false,
-      "item": "可愛捏捏、Slime (250ml)",
-      "post_text": "最後清貨。最後4日租！！\n全部買1送2！唔要貨🥹🥹\n 🏪 葵廣2樓 別樹一格C72舖E36🫶🏻\n🤍$10可愛捏捏 買1送2（$10共3件）\n🤍$16 Slime (250ml） 買1送2 （$16共750ml)，再送一支成形成（黐手時可加2-3滴）\n✨希望大家幫我清咗佢🙏🏻🙏🏻",
-      "post_url": null,
-      "posted_at": "2026-12-11T21:40:09.000Z",
-      "price_text": "$10買1送2（共3件）；$16買1送2（共750ml）",
-      "source_key": "threads-search",
-      "source_name": "Threads @casmr.hkyo",
-      "store": "別樹一格"
     }
   ],
-  "lastUpdatedAt": "2026-12-25T21:06:02.405Z",
+  "lastUpdatedAt": "2026-12-25T23:07:16.696Z",
   "sourceTotal": 15,
-  "syncedAt": "2026-12-26T06:59:57+08:00",
-  "todayNew": 0,
-  "totalLive": 568
+  "syncedAt": "2026-12-26T08:59:22+08:00",
+  "todayNew": 1,
+  "totalLive": 567
 }
